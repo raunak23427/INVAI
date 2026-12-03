@@ -169,6 +169,15 @@ class SavedInvoiceControlTests(unittest.TestCase):
         self.assertIn("NS-PPR-10", conflicts[0]["first_reading"])
         self.assertIn("NS-PPR-1O", conflicts[0]["second_reading"])
 
+    def test_ocr_recovers_totals_when_first_pass_has_only_an_unbalanced_row(self):
+        content = self.invoice("SCAN-FAINT", [2])
+        header = "Vendor: Northstar Office Supply\nInvoice Number: SCAN-FAINT\n"
+        first = header + "SKU Description Qty Unit Price Amount\nAmount 121.00 90.75 211.75 0.00"
+        second = header + "Subtotal: 211.75\nTax: 0.00\nTotal: 211.75"
+        self.assertEqual(len(extract_invoice(first).line_items), 1)
+        with patch("pytesseract.image_to_string", side_effect=[first, second]):
+            self.assertEqual(extract_text_with_ocr(content), second)
+
     def test_blank_documents_reject_without_ocr_or_groq(self):
         with fitz.open() as document:
             page = document.new_page()

@@ -915,18 +915,16 @@ def _prefers_aligned_ocr(original: InvoiceData, aligned: InvoiceData) -> bool:
     after = {key: getattr(aligned, key).value for key in fields if getattr(aligned, key).value is not None}
     if any(value.casefold() != (after.get(key) or "").casefold() for key, value in before.items()):
         return False
-    if len(aligned.line_items) < len(original.line_items):
-        return False
-
     def row_facts(invoice):
         return Counter((row.item_code.casefold(), row.quantity, row.unit_price, row.amount)
-                       for row in invoice.line_items if row.source_page is not None
-                       and abs(Decimal(str(row.quantity)) * Decimal(str(row.unit_price))
+                       for row in invoice.line_items
+                       if abs(Decimal(str(row.quantity)) * Decimal(str(row.unit_price))
                                - Decimal(str(row.amount))) <= Decimal("0.02"))
 
-    if not row_facts(original) <= row_facts(aligned):
+    before_rows, after_rows = row_facts(original), row_facts(aligned)
+    if not before_rows <= after_rows:
         return False
-    return (len(after) > len(before) or len(aligned.line_items) > len(original.line_items)
+    return (len(after) > len(before) or after_rows != before_rows
             or (table_reconciles(aligned) and not table_reconciles(original)))
 
 
@@ -957,7 +955,7 @@ def extract_text_with_ocr(content: bytes, page_indexes=None, conflicts=None) -> 
     try:
         import fitz
         import pytesseract
-        from PIL import Image
+        from PIL import Image, ImageOps
         import io
     except ImportError as exc:
         raise ValueError("The PDF needs OCR, but PyMuPDF, Pillow, pytesseract, or Tesseract is unavailable. Install the missing local OCR component or review the document manually.") from exc
@@ -977,7 +975,7 @@ def extract_text_with_ocr(content: bytes, page_indexes=None, conflicts=None) -> 
                 if not table_reconciles(invoice):
                     dense = page.get_pixmap(matrix=fitz.Matrix(3, 3), colorspace=fitz.csGRAY, alpha=False)
                     with Image.open(io.BytesIO(dense.tobytes("png"))) as image:
-                        aligned = pytesseract.image_to_string(image, config="--psm 6").replace("\t", " ")
+                        aligned = pytesseract.image_to_string(ImageOps.autocontrast(image), config="--psm 6").replace("\t", " ")
                     alternate = extract_invoice(aligned)
                     disagreements = list(ocr_line_conflicts(invoice, alternate, page.number + 1))
                     if conflicts is not None:

@@ -966,7 +966,7 @@ if page == "Process invoice" and intake_layout != "Batch upload":
                                                   extraction_mode=extraction_mode, refresh_extraction=refresh_extraction)
                         progress_slot.empty()
                         if result.get("already_processed"):
-                            st.info("This exact PDF was already processed. Showing its original invoice record.")
+                            st.info("Showing the saved run for this PDF. To compare extraction methods, open Extraction options and save a fresh attempt.")
                         if result.get("blank_reclassified"):
                             st.info("The existing record was updated after confirming the invoice was blank.")
                         if result.get("extraction_attempt"):

@@ -24,7 +24,7 @@ ROOT = Path(__file__).parent
 
 def _local_extractor_profile():
     """Include OCR availability in cache identity so enabling OCR refreshes old blanks."""
-    return "local-patterns-v9-tesseract" if shutil.which("tesseract") else "local-patterns-v9-no-tesseract"
+    return "local-patterns-v10-tesseract" if shutil.which("tesseract") else "local-patterns-v10-no-tesseract"
 
 
 _reference_override = ContextVar("ap_reference_override", default=None)
