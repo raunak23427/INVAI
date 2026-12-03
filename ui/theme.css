@@ -95,7 +95,7 @@ body::before {
 .mobile-workspace-header { display: none; }
 
 .st-key-workspace_page [role="radiogroup"] { gap: .28rem; align-items: stretch; margin-top: .4rem; }
-.st-key-workspace_page label[data-baseweb="radio"] {
+.st-key-workspace_page label:is([data-baseweb="radio"], [data-testid="stRadioOption"]) {
   width: 100%;
   min-height: 44px;
   margin: 0;
@@ -104,16 +104,16 @@ body::before {
   border-radius: 100px;
   transition: background-color .2s ease;
 }
-.st-key-workspace_page label[data-baseweb="radio"]:hover { background: #e8e3ee; }
-.st-key-workspace_page label[data-baseweb="radio"]:has(input:checked) { background: #e3ebe1; border-color: #dce5d9; }
+.st-key-workspace_page label:is([data-baseweb="radio"], [data-testid="stRadioOption"]):hover { background: #e8e3ee; }
+.st-key-workspace_page label:is([data-baseweb="radio"], [data-testid="stRadioOption"]):has(input:checked) { background: #e3ebe1; border-color: #dce5d9; }
 .st-key-workspace_page label p { color: #514a51; font-size: .95rem; }
 .st-key-workspace_page label:has(input:checked) p { color: var(--ink); font-weight: 630; }
-.st-key-workspace_page label[data-baseweb="radio"] > div:first-child,
-.st-key-invoice-source label[data-baseweb="radio"] > div:first-child,
-.st-key-guided-scenario label[data-baseweb="radio"] > div:first-child,
-.st-key-surprise-invoice label[data-baseweb="radio"] > div:first-child { display: none; }
 :is(.st-key-workspace_page,.st-key-invoice-source,.st-key-guided-scenario,.st-key-surprise-invoice)
-label[data-baseweb="radio"]:focus-within { outline: 2px solid #865b78; outline-offset: -2px; }
+label[data-baseweb="radio"] > div:first-child,
+:is(.st-key-workspace_page,.st-key-invoice-source,.st-key-guided-scenario,.st-key-surprise-invoice)
+label[data-testid="stRadioOption"] > span:has(input[type="radio"]) + div > div:first-child:not([data-testid="stMarkdownContainer"]) { display: none; }
+:is(.st-key-workspace_page,.st-key-invoice-source,.st-key-guided-scenario,.st-key-surprise-invoice)
+label:is([data-baseweb="radio"], [data-testid="stRadioOption"]):focus-within { outline: 2px solid #865b78; outline-offset: -2px; }
 
 .workspace-heading h1 {
   color: var(--ink);
@@ -143,8 +143,8 @@ label[data-baseweb="radio"]:focus-within { outline: 2px solid #865b78; outline-o
 }
 .st-key-workspace-source { min-width: 0; }
 .st-key-invoice-source [role="radiogroup"] { gap: .35rem; flex-wrap: wrap; }
-.st-key-invoice-source label[data-baseweb="radio"] { margin: 0; padding: .4rem .67rem; border: 1px solid var(--line); border-radius: 100px; background: #f8f5f2; }
-.st-key-invoice-source label[data-baseweb="radio"]:has(input:checked) { background: var(--sage); border-color: #cbd8c7; }
+.st-key-invoice-source label:is([data-baseweb="radio"], [data-testid="stRadioOption"]) { margin: 0; padding: .4rem .67rem; border: 1px solid var(--line); border-radius: 100px; background: #f8f5f2; }
+.st-key-invoice-source label:is([data-baseweb="radio"], [data-testid="stRadioOption"]):has(input:checked) { background: var(--sage); border-color: #cbd8c7; }
 
 .stApp button[data-testid="stBaseButton-primary"],
 .stApp button[data-testid="stBaseButton-primaryFormSubmit"] {
@@ -255,7 +255,7 @@ label[data-baseweb="radio"]:focus-within { outline: 2px solid #865b78; outline-o
   scrollbar-color: #c9bdce transparent;
   padding: .18rem .14rem .64rem;
 }
-:is(.st-key-guided-scenario,.st-key-surprise-invoice) label[data-baseweb="radio"] {
+:is(.st-key-guided-scenario,.st-key-surprise-invoice) label:is([data-baseweb="radio"], [data-testid="stRadioOption"]) {
   align-items: start;
   flex: 0 0 clamp(9.25rem, 20vw, 12.3rem);
   min-height: 5.1rem;
@@ -267,8 +267,8 @@ label[data-baseweb="radio"]:focus-within { outline: 2px solid #865b78; outline-o
   scroll-snap-align: start;
   box-shadow: var(--shadow);
 }
-:is(.st-key-guided-scenario,.st-key-surprise-invoice) label[data-baseweb="radio"]:hover { background: #f7f2f8; }
-:is(.st-key-guided-scenario,.st-key-surprise-invoice) label[data-baseweb="radio"]:has(input:checked) { background: var(--lavender); border-color: #ae9ebc; }
+:is(.st-key-guided-scenario,.st-key-surprise-invoice) label:is([data-baseweb="radio"], [data-testid="stRadioOption"]):hover { background: #f7f2f8; }
+:is(.st-key-guided-scenario,.st-key-surprise-invoice) label:is([data-baseweb="radio"], [data-testid="stRadioOption"]):has(input:checked) { background: var(--lavender); border-color: #ae9ebc; }
 :is(.st-key-guided-scenario,.st-key-surprise-invoice) label p { font-size: .94rem; font-weight: 600; color: var(--ink); line-height: 1.17; white-space: normal; }
 :is(.st-key-guided-scenario,.st-key-surprise-invoice) label small p { color: #665b67; font-size: .78rem; font-weight: 400; }
 
