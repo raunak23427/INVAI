@@ -112,7 +112,7 @@ body::before {
 label[data-baseweb="radio"] > div:first-child,
 :is(.st-key-workspace_page,.st-key-invoice-source,.st-key-guided-scenario,.st-key-surprise-invoice)
 label[data-testid="stRadioOption"] > span:has(input[type="radio"]) + div > div:first-child:not([data-testid="stMarkdownContainer"]) { display: none; }
-:is(.st-key-workspace_page,.st-key-invoice-source,.st-key-guided-scenario,.st-key-surprise-invoice)
+:is(.st-key-workspace_page,.st-key-invoice-source)
 label:is([data-baseweb="radio"], [data-testid="stRadioOption"]):focus-within { outline: 2px solid #865b78; outline-offset: -2px; }
 
 .workspace-heading h1 {
@@ -273,6 +273,10 @@ label:is([data-baseweb="radio"], [data-testid="stRadioOption"]):focus-within { o
 }
 :is(.st-key-guided-scenario,.st-key-surprise-invoice) [role="radiogroup"] > :is(label[data-baseweb="radio"], div:has(> label[data-testid="stRadioOption"])):hover { background: #f7f2f8; }
 :is(.st-key-guided-scenario,.st-key-surprise-invoice) [role="radiogroup"] > :is(label[data-baseweb="radio"], div:has(> label[data-testid="stRadioOption"])):has(input:checked) { background: var(--lavender); border-color: #ae9ebc; }
+:is(.st-key-guided-scenario,.st-key-surprise-invoice) [role="radiogroup"] > :is(label[data-baseweb="radio"], div:has(> label[data-testid="stRadioOption"])):has(input:focus-visible) {
+  outline: 2px solid #865b78;
+  outline-offset: -2px;
+}
 :is(.st-key-guided-scenario,.st-key-surprise-invoice) label[data-testid="stRadioOption"] { min-height: 0; padding: 0; width: 100%; }
 :is(.st-key-guided-scenario,.st-key-surprise-invoice) label[data-testid="stRadioOption"]::after { content: ""; position: absolute; inset: 0; cursor: pointer; }
 :is(.st-key-guided-scenario,.st-key-surprise-invoice) [data-testid="stRadioCaption"] { margin: .3rem 0 0; padding: 0; }
