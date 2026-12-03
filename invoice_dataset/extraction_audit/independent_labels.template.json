@@ -1,0 +1,215 @@
+{
+  "reviewer": "",
+  "cases": [
+    {
+      "file": "test/0014-a.pdf",
+      "expected": "",
+      "required_review_checks": [],
+      "fields": {},
+      "line_items": null
+    },
+    {
+      "file": "test/0014.pdf",
+      "expected": "",
+      "required_review_checks": [],
+      "fields": {},
+      "line_items": null
+    },
+    {
+      "file": "test/0028.pdf",
+      "expected": "",
+      "required_review_checks": [],
+      "fields": {},
+      "line_items": null
+    },
+    {
+      "file": "test/0042.pdf",
+      "expected": "",
+      "required_review_checks": [],
+      "fields": {},
+      "line_items": null
+    },
+    {
+      "file": "test/0067-a.pdf",
+      "expected": "",
+      "required_review_checks": [],
+      "fields": {},
+      "line_items": null
+    },
+    {
+      "file": "test/0067-b.pdf",
+      "expected": "",
+      "required_review_checks": [],
+      "fields": {},
+      "line_items": null
+    },
+    {
+      "file": "test/0067.pdf",
+      "expected": "",
+      "required_review_checks": [],
+      "fields": {},
+      "line_items": null
+    },
+    {
+      "file": "test/0083.pdf",
+      "expected": "",
+      "required_review_checks": [],
+      "fields": {},
+      "line_items": null
+    },
+    {
+      "file": "test/0090.pdf",
+      "expected": "",
+      "required_review_checks": [],
+      "fields": {},
+      "line_items": null
+    },
+    {
+      "file": "test/0112.pdf",
+      "expected": "",
+      "required_review_checks": [],
+      "fields": {},
+      "line_items": null
+    },
+    {
+      "file": "test/0117.pdf",
+      "expected": "",
+      "required_review_checks": [],
+      "fields": {},
+      "line_items": null
+    },
+    {
+      "file": "test/0132.pdf",
+      "expected": "",
+      "required_review_checks": [],
+      "fields": {},
+      "line_items": null
+    },
+    {
+      "file": "test/0146.pdf",
+      "expected": "",
+      "required_review_checks": [],
+      "fields": {},
+      "line_items": null
+    },
+    {
+      "file": "validation/0023.pdf",
+      "expected": "",
+      "required_review_checks": [],
+      "fields": {},
+      "line_items": null
+    },
+    {
+      "file": "validation/0025.pdf",
+      "expected": "",
+      "required_review_checks": [],
+      "fields": {},
+      "line_items": null
+    },
+    {
+      "file": "validation/0037.pdf",
+      "expected": "",
+      "required_review_checks": [],
+      "fields": {},
+      "line_items": null
+    },
+    {
+      "file": "validation/0042.pdf",
+      "expected": "",
+      "required_review_checks": [],
+      "fields": {},
+      "line_items": null
+    },
+    {
+      "file": "validation/0052-a.pdf",
+      "expected": "",
+      "required_review_checks": [],
+      "fields": {},
+      "line_items": null
+    },
+    {
+      "file": "validation/0052.pdf",
+      "expected": "",
+      "required_review_checks": [],
+      "fields": {},
+      "line_items": null
+    },
+    {
+      "file": "validation/0059-a.pdf",
+      "expected": "",
+      "required_review_checks": [],
+      "fields": {},
+      "line_items": null
+    },
+    {
+      "file": "validation/0059.pdf",
+      "expected": "",
+      "required_review_checks": [],
+      "fields": {},
+      "line_items": null
+    },
+    {
+      "file": "validation/0083.pdf",
+      "expected": "",
+      "required_review_checks": [],
+      "fields": {},
+      "line_items": null
+    },
+    {
+      "file": "validation/0089.pdf",
+      "expected": "",
+      "required_review_checks": [],
+      "fields": {},
+      "line_items": null
+    },
+    {
+      "file": "validation/0103.pdf",
+      "expected": "",
+      "required_review_checks": [],
+      "fields": {},
+      "line_items": null
+    },
+    {
+      "file": "validation/0104.pdf",
+      "expected": "",
+      "required_review_checks": [],
+      "fields": {},
+      "line_items": null
+    },
+    {
+      "file": "validation/0105.pdf",
+      "expected": "",
+      "required_review_checks": [],
+      "fields": {},
+      "line_items": null
+    },
+    {
+      "file": "validation/0130.pdf",
+      "expected": "",
+      "required_review_checks": [],
+      "fields": {},
+      "line_items": null
+    },
+    {
+      "file": "validation/0135.pdf",
+      "expected": "",
+      "required_review_checks": [],
+      "fields": {},
+      "line_items": null
+    },
+    {
+      "file": "validation/0140.pdf",
+      "expected": "",
+      "required_review_checks": [],
+      "fields": {},
+      "line_items": null
+    },
+    {
+      "file": "validation/0141.pdf",
+      "expected": "",
+      "required_review_checks": [],
+      "fields": {},
+      "line_items": null
+    }
+  ]
+}

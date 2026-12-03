@@ -1,0 +1,10 @@
+{
+  "as_of": "2026-11-29",
+  "tolerance_pct": 2,
+  "major_variance_pct": 5,
+  "duplicate_window_days": 30,
+  "stale_days": 365,
+  "future_days": 7,
+  "threshold_just_under": [9500,10000],
+  "round_amount_flag": true
+}

@@ -1,0 +1,9 @@
+{
+  "scenario_id": "threshold_change",
+  "steps": [
+    "Run an invoice below current threshold",
+    "Lower threshold",
+    "Process a new invoice"
+  ],
+  "expected_outcome": "New invoice sees new policy; earlier run stays unchanged."
+}

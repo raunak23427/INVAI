@@ -1,0 +1,8 @@
+* text=auto
+Dockerfile text eol=lf
+*.pdf binary
+*.zip binary
+*.docx binary
+*.png binary
+*.jpg binary
+*.woff2 binary

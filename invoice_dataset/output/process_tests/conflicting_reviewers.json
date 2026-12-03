@@ -1,0 +1,8 @@
+{
+  "scenario_id": "conflicting_reviewers",
+  "steps": [
+    "Open one pending invoice twice",
+    "Submit opposing dispositions concurrently"
+  ],
+  "expected_outcome": "Only one final disposition commits."
+}

@@ -1,0 +1,589 @@
+{
+  "false_approvals": {
+    "correct": 0,
+    "total": 175
+  },
+  "clean_invoices_auto_approved": {
+    "correct": 2,
+    "total": 182
+  },
+  "decision_accuracy": {
+    "correct": 165,
+    "total": 360
+  },
+  "per_field_accuracy": {
+    "vendor_id": {
+      "correct": 300,
+      "total": 338
+    },
+    "invoice_no": {
+      "correct": 107,
+      "total": 337
+    },
+    "invoice_date": {
+      "correct": 137,
+      "total": 321
+    },
+    "due_date": {
+      "correct": 185,
+      "total": 345
+    },
+    "po_number": {
+      "correct": 157,
+      "total": 329
+    },
+    "currency": {
+      "correct": 186,
+      "total": 337
+    },
+    "subtotal": {
+      "correct": 99,
+      "total": 345
+    },
+    "tax": {
+      "correct": 97,
+      "total": 337
+    },
+    "shipping": {
+      "correct": 3,
+      "total": 345
+    },
+    "discount": {
+      "correct": 0,
+      "total": 345
+    },
+    "total": {
+      "correct": 225,
+      "total": 337
+    },
+    "tax_id": {
+      "correct": 180,
+      "total": 342
+    },
+    "bank_last4": {
+      "correct": 185,
+      "total": 334
+    },
+    "remit_to": {
+      "correct": 306,
+      "total": 345
+    },
+    "line_items": {
+      "correct": 184,
+      "total": 345
+    }
+  },
+  "by_scenario": {
+    "A1": {
+      "correct": 0,
+      "total": 4
+    },
+    "A10": {
+      "correct": 0,
+      "total": 8
+    },
+    "A2": {
+      "correct": 0,
+      "total": 3
+    },
+    "A3": {
+      "correct": 0,
+      "total": 3
+    },
+    "A4": {
+      "correct": 8,
+      "total": 8
+    },
+    "A5": {
+      "correct": 2,
+      "total": 3
+    },
+    "A6": {
+      "correct": 0,
+      "total": 3
+    },
+    "A7": {
+      "correct": 8,
+      "total": 8
+    },
+    "A8": {
+      "correct": 3,
+      "total": 3
+    },
+    "A9": {
+      "correct": 0,
+      "total": 9
+    },
+    "B1": {
+      "correct": 1,
+      "total": 106
+    },
+    "B2": {
+      "correct": 0,
+      "total": 8
+    },
+    "B3": {
+      "correct": 8,
+      "total": 8
+    },
+    "B4": {
+      "correct": 0,
+      "total": 9
+    },
+    "B5": {
+      "correct": 8,
+      "total": 8
+    },
+    "B6": {
+      "correct": 8,
+      "total": 8
+    },
+    "B7": {
+      "correct": 8,
+      "total": 8
+    },
+    "C1": {
+      "correct": 8,
+      "total": 8
+    },
+    "C10": {
+      "correct": 8,
+      "total": 8
+    },
+    "C2": {
+      "correct": 8,
+      "total": 8
+    },
+    "C3": {
+      "correct": 3,
+      "total": 3
+    },
+    "C4": {
+      "correct": 8,
+      "total": 8
+    },
+    "C5": {
+      "correct": 8,
+      "total": 8
+    },
+    "C6": {
+      "correct": 8,
+      "total": 8
+    },
+    "C7": {
+      "correct": 8,
+      "total": 8
+    },
+    "C8": {
+      "correct": 8,
+      "total": 8
+    },
+    "C9": {
+      "correct": 8,
+      "total": 8
+    },
+    "CLEAN": {
+      "correct": 1,
+      "total": 126
+    },
+    "D1": {
+      "correct": 0,
+      "total": 7
+    },
+    "D2": {
+      "correct": 17,
+      "total": 17
+    },
+    "D3": {
+      "correct": 0,
+      "total": 7
+    },
+    "D4": {
+      "correct": 0,
+      "total": 8
+    },
+    "D5": {
+      "correct": 0,
+      "total": 8
+    },
+    "D6": {
+      "correct": 17,
+      "total": 17
+    },
+    "D7": {
+      "correct": 8,
+      "total": 8
+    },
+    "D8": {
+      "correct": 17,
+      "total": 17
+    },
+    "D9": {
+      "correct": 0,
+      "total": 7
+    },
+    "E1": {
+      "correct": 8,
+      "total": 8
+    },
+    "E2": {
+      "correct": 8,
+      "total": 8
+    },
+    "E3": {
+      "correct": 8,
+      "total": 8
+    },
+    "E4": {
+      "correct": 8,
+      "total": 8
+    },
+    "E5": {
+      "correct": 8,
+      "total": 8
+    },
+    "E6": {
+      "correct": 8,
+      "total": 8
+    },
+    "E7": {
+      "correct": 8,
+      "total": 8
+    },
+    "E8": {
+      "correct": 0,
+      "total": 7
+    },
+    "E9": {
+      "correct": 8,
+      "total": 8
+    },
+    "F1": {
+      "correct": 3,
+      "total": 3
+    },
+    "F2": {
+      "correct": 3,
+      "total": 3
+    },
+    "F3": {
+      "correct": 3,
+      "total": 3
+    },
+    "F4": {
+      "correct": 3,
+      "total": 3
+    },
+    "F5": {
+      "correct": 3,
+      "total": 3
+    },
+    "F6": {
+      "correct": 0,
+      "total": 3
+    },
+    "F7": {
+      "correct": 3,
+      "total": 3
+    },
+    "F8": {
+      "correct": 0,
+      "total": 3
+    },
+    "F9": {
+      "correct": 3,
+      "total": 3
+    },
+    "G1": {
+      "correct": 8,
+      "total": 8
+    },
+    "G10": {
+      "correct": 0,
+      "total": 8
+    },
+    "G11": {
+      "correct": 8,
+      "total": 8
+    },
+    "G12": {
+      "correct": 0,
+      "total": 8
+    },
+    "G13": {
+      "correct": 3,
+      "total": 3
+    },
+    "G2": {
+      "correct": 0,
+      "total": 8
+    },
+    "G3": {
+      "correct": 0,
+      "total": 8
+    },
+    "G4": {
+      "correct": 8,
+      "total": 8
+    },
+    "G5": {
+      "correct": 8,
+      "total": 8
+    },
+    "G6": {
+      "correct": 8,
+      "total": 8
+    },
+    "G7": {
+      "correct": 8,
+      "total": 8
+    },
+    "G8": {
+      "correct": 3,
+      "total": 3
+    },
+    "G9": {
+      "correct": 6,
+      "total": 8
+    },
+    "H1": {
+      "correct": 8,
+      "total": 8
+    },
+    "H10": {
+      "correct": 8,
+      "total": 8
+    },
+    "H11": {
+      "correct": 0,
+      "total": 8
+    },
+    "H12": {
+      "correct": 8,
+      "total": 8
+    },
+    "H2": {
+      "correct": 8,
+      "total": 8
+    },
+    "H3": {
+      "correct": 8,
+      "total": 8
+    },
+    "H4": {
+      "correct": 0,
+      "total": 9
+    },
+    "H5": {
+      "correct": 8,
+      "total": 8
+    },
+    "H6": {
+      "correct": 8,
+      "total": 8
+    },
+    "H7": {
+      "correct": 0,
+      "total": 8
+    },
+    "H8": {
+      "correct": 8,
+      "total": 8
+    },
+    "H9": {
+      "correct": 8,
+      "total": 8
+    },
+    "I1": {
+      "correct": 8,
+      "total": 8
+    },
+    "I2": {
+      "correct": 8,
+      "total": 8
+    },
+    "I3": {
+      "correct": 0,
+      "total": 9
+    },
+    "I4": {
+      "correct": 8,
+      "total": 8
+    },
+    "I5": {
+      "correct": 8,
+      "total": 8
+    },
+    "J1": {
+      "correct": 8,
+      "total": 8
+    },
+    "J2": {
+      "correct": 0,
+      "total": 8
+    },
+    "J3": {
+      "correct": 0,
+      "total": 8
+    },
+    "J4": {
+      "correct": 8,
+      "total": 8
+    },
+    "J5": {
+      "correct": 8,
+      "total": 8
+    },
+    "J6": {
+      "correct": 8,
+      "total": 8
+    },
+    "J7": {
+      "correct": 8,
+      "total": 8
+    },
+    "J8": {
+      "correct": 8,
+      "total": 8
+    },
+    "J9": {
+      "correct": 8,
+      "total": 8
+    },
+    "K1": {
+      "correct": 8,
+      "total": 8
+    },
+    "K2": {
+      "correct": 8,
+      "total": 8
+    },
+    "K3": {
+      "correct": 8,
+      "total": 8
+    },
+    "K4": {
+      "correct": 24,
+      "total": 24
+    },
+    "K5": {
+      "correct": 0,
+      "total": 3
+    },
+    "K6": {
+      "correct": 8,
+      "total": 8
+    },
+    "K7": {
+      "correct": 8,
+      "total": 8
+    },
+    "L": {
+      "correct": 8,
+      "total": 8
+    }
+  },
+  "by_layout": {
+    "1": {
+      "correct": 37,
+      "total": 60
+    },
+    "2": {
+      "correct": 34,
+      "total": 60
+    },
+    "3": {
+      "correct": 37,
+      "total": 60
+    },
+    "4": {
+      "correct": 10,
+      "total": 36
+    },
+    "5": {
+      "correct": 13,
+      "total": 36
+    },
+    "6": {
+      "correct": 10,
+      "total": 36
+    },
+    "7": {
+      "correct": 14,
+      "total": 36
+    },
+    "8": {
+      "correct": 10,
+      "total": 36
+    }
+  },
+  "by_scan": {
+    "blurred": {
+      "correct": 13,
+      "total": 22
+    },
+    "digital": {
+      "correct": 107,
+      "total": 257
+    },
+    "grayscale": {
+      "correct": 7,
+      "total": 21
+    },
+    "low_contrast": {
+      "correct": 2,
+      "total": 16
+    },
+    "phone_photo": {
+      "correct": 9,
+      "total": 13
+    },
+    "skewed": {
+      "correct": 18,
+      "total": 19
+    },
+    "stamped": {
+      "correct": 9,
+      "total": 12
+    }
+  },
+  "confusion_matrix": {
+    "review": {
+      "error": 7,
+      "review": 137,
+      "reject": 1
+    },
+    "approve": {
+      "error": 3,
+      "review": 177,
+      "approve": 2
+    },
+    "replay": {
+      "replay": 3
+    },
+    "reject": {
+      "review": 7,
+      "reject": 23
+    }
+  },
+  "review_rate": {
+    "correct": 321,
+    "total": 360
+  },
+  "processing_failures": {
+    "correct": 10,
+    "total": 360
+  },
+  "placeholder_account_leaks": 0,
+  "observed_routes": {
+    "error": 10,
+    "review": 321,
+    "reject": 24,
+    "replay": 3,
+    "approve": 2
+  },
+  "false_approval_cases": [],
+  "processing_error_types": {
+    "validation_error": 10
+  }
+}

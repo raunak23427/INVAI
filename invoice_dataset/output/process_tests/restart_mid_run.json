@@ -1,0 +1,8 @@
+{
+  "scenario_id": "restart_mid_run",
+  "steps": [
+    "Interrupt processing before commit",
+    "Restart the app and retry"
+  ],
+  "expected_outcome": "No partial invoice is visible; a retry completes once."
+}

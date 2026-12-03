@@ -1,0 +1,449 @@
+{
+  "observed_routes": {
+    "approve": 5,
+    "review": 27,
+    "reject": 1
+  },
+  "focused_checks_passed": 14,
+  "focused_checks_total": 14,
+  "changed_routes": [],
+  "cases": [
+    {
+      "file": "judge-clean.pdf",
+      "label": "Judge · Clean invoice and duplicate-series original",
+      "vendor": "Bronze Trestle Printworks Inc.",
+      "po": "PO-2014",
+      "observed_route": "approve",
+      "flagged_checks": []
+    },
+    {
+      "file": "judge-fraud.pdf",
+      "label": "Judge · Urgent bank change with incorrect suffix",
+      "vendor": "Bright Shoal Data Services Co.",
+      "po": "PO-2013",
+      "observed_route": "review",
+      "flagged_checks": [
+        "bank",
+        "urgent_bank_change"
+      ]
+    },
+    {
+      "file": "judge-duplicate-variant.pdf",
+      "label": "Judge · Disguised duplicate, run after clean original",
+      "vendor": "Bronze Trestle Printworks Inc.",
+      "po": "PO-2014",
+      "observed_route": "review",
+      "flagged_checks": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "file": "judge-untrusted-note.pdf",
+      "label": "Judge · Untrusted approval claim inside the invoice",
+      "vendor": "Brook Reed Printworks Inc.",
+      "po": "PO-2015",
+      "observed_route": "review",
+      "flagged_checks": [
+        "untrusted_document_instruction"
+      ]
+    },
+    {
+      "file": "judge-split-1.pdf",
+      "label": "Judge · Split PO, installment 1 of 3",
+      "vendor": "Northstar Office Supply",
+      "po": "PO-1001",
+      "observed_route": "approve",
+      "flagged_checks": []
+    },
+    {
+      "file": "judge-split-2.pdf",
+      "label": "Judge · Split PO, installment 2 of 3",
+      "vendor": "Northstar Office Supply",
+      "po": "PO-1001",
+      "observed_route": "approve",
+      "flagged_checks": []
+    },
+    {
+      "file": "judge-split-3.pdf",
+      "label": "Judge · Split PO, installment 3 of 3",
+      "vendor": "Northstar Office Supply",
+      "po": "PO-1001",
+      "observed_route": "review",
+      "flagged_checks": [
+        "po_line_match"
+      ]
+    },
+    {
+      "label": "Color letterhead",
+      "file": "01-v007.pdf",
+      "vendor": "Alder Span Workplace Furnishings LLC",
+      "po": "PO-2001",
+      "observed_route": "approve",
+      "flagged_checks": []
+    },
+    {
+      "label": "Black-and-white scan",
+      "file": "02-v008.pdf",
+      "vendor": "Arbor Finch Workplace Furnishings LLC",
+      "po": "PO-2002",
+      "observed_route": "review",
+      "flagged_checks": [
+        "po_line_match",
+        "line_items"
+      ]
+    },
+    {
+      "label": "Low-contrast photocopy",
+      "file": "03-v009.pdf",
+      "vendor": "Ashen Brook Data Services Co.",
+      "po": "PO-2003",
+      "observed_route": "review",
+      "flagged_checks": [
+        "extraction_evidence",
+        "completeness",
+        "bank",
+        "invoice_total_selection",
+        "purchase_order",
+        "line_items",
+        "arithmetic"
+      ]
+    },
+    {
+      "label": "Skewed scan",
+      "file": "04-v010.pdf",
+      "vendor": "Aspen Ledger Printworks Co.",
+      "po": "PO-2004",
+      "observed_route": "review",
+      "flagged_checks": [
+        "extraction_evidence",
+        "completeness",
+        "bank",
+        "invoice_total_selection",
+        "purchase_order",
+        "line_items",
+        "arithmetic"
+      ]
+    },
+    {
+      "label": "Phone photo with shadows",
+      "file": "05-v011.pdf",
+      "vendor": "Banner Trace Building Services Inc.",
+      "po": "PO-2005",
+      "observed_route": "review",
+      "flagged_checks": [
+        "completeness",
+        "bank",
+        "invoice_total_selection",
+        "purchase_order",
+        "line_items",
+        "arithmetic"
+      ]
+    },
+    {
+      "label": "Blurred scan",
+      "file": "06-v012.pdf",
+      "vendor": "Bay Laurel Workplace Furnishings Co.",
+      "po": "PO-2006",
+      "observed_route": "review",
+      "flagged_checks": [
+        "completeness",
+        "vendor",
+        "purchase_order",
+        "line_items",
+        "arithmetic"
+      ]
+    },
+    {
+      "label": "Rotated landscape",
+      "file": "07-v013.pdf",
+      "vendor": "Birch Lantern Environmental Testing",
+      "po": "PO-2007",
+      "observed_route": "review",
+      "flagged_checks": [
+        "completeness",
+        "vendor",
+        "purchase_order",
+        "line_items",
+        "arithmetic"
+      ]
+    },
+    {
+      "label": "Two-page invoice",
+      "file": "08-v014.pdf",
+      "vendor": "Black Sedge Electrical LLC",
+      "po": "PO-2008",
+      "observed_route": "approve",
+      "flagged_checks": []
+    },
+    {
+      "label": "Totals that disagree",
+      "file": "09-v015.pdf",
+      "vendor": "Blue Tern Graphic Studio Inc.",
+      "po": "PO-2009",
+      "observed_route": "review",
+      "flagged_checks": [
+        "completeness",
+        "invoice_total_selection",
+        "arithmetic"
+      ]
+    },
+    {
+      "label": "Quantity above receipts",
+      "file": "10-v016.pdf",
+      "vendor": "Boreal Field Freight Inc.",
+      "po": "PO-2010",
+      "observed_route": "review",
+      "flagged_checks": [
+        "po_line_match"
+      ]
+    },
+    {
+      "label": "Vendor on onboarding hold",
+      "file": "11-v017.pdf",
+      "vendor": "Bracken Vale Lab Materials",
+      "po": "PO-2011",
+      "observed_route": "reject",
+      "flagged_checks": [
+        "vendor",
+        "purchase_order",
+        "po_line_match"
+      ]
+    },
+    {
+      "label": "Bank-change request on a stamped scan",
+      "file": "12-v018.pdf",
+      "vendor": "Bramble Point Electrical Inc.",
+      "po": "PO-2012",
+      "observed_route": "review",
+      "flagged_checks": [
+        "completeness",
+        "urgent_bank_change",
+        "po_line_match",
+        "line_items",
+        "arithmetic"
+      ]
+    },
+    {
+      "file": "judge-scan-missing.pdf",
+      "label": "Judge · Black-and-white scan with no invoice number",
+      "vendor": "Cairn Row Specialty Metals",
+      "po": "PO-2016",
+      "treatment": "grayscale",
+      "expected_route": "review",
+      "expected_check": "completeness",
+      "observed_route": "review",
+      "flagged_checks": [
+        "completeness",
+        "po_line_match",
+        "line_items"
+      ],
+      "passed": true
+    },
+    {
+      "file": "placeholder-number.pdf",
+      "label": "Placeholder invoice number · TBD",
+      "vendor": "Canyon Lark Industrial Supply LLC",
+      "po": "PO-2017",
+      "treatment": "digital",
+      "expected_route": "review",
+      "expected_check": "invoice_number_placeholder",
+      "observed_route": "review",
+      "flagged_checks": [
+        "invoice_number_placeholder"
+      ],
+      "passed": true
+    },
+    {
+      "file": "future-date.pdf",
+      "label": "Future invoice date",
+      "vendor": "Cedar Meridian Workplace Furnishings Co.",
+      "po": "PO-2018",
+      "treatment": "digital",
+      "expected_route": "review",
+      "expected_check": "invoice_date",
+      "observed_route": "review",
+      "flagged_checks": [
+        "invoice_date"
+      ],
+      "passed": true
+    },
+    {
+      "file": "due-before-invoice.pdf",
+      "label": "Due date before invoice date",
+      "vendor": "Chalk Bluff Packaging Inc.",
+      "po": "PO-2019",
+      "treatment": "digital",
+      "expected_route": "review",
+      "expected_check": "due_date_before_invoice",
+      "observed_route": "review",
+      "flagged_checks": [
+        "due_date_before_invoice"
+      ],
+      "passed": true
+    },
+    {
+      "file": "po-missing.pdf",
+      "label": "Missing purchase order · two-page invoice",
+      "vendor": "Cinder Hollow Learning Studio LLC",
+      "po": "PO-2020",
+      "treatment": "digital",
+      "expected_route": "review",
+      "expected_check": "purchase_order",
+      "observed_route": "review",
+      "flagged_checks": [
+        "completeness",
+        "purchase_order"
+      ],
+      "passed": true
+    },
+    {
+      "file": "wrong-currency.pdf",
+      "label": "EUR invoice against a USD purchase order",
+      "vendor": "Clear Estuary Building Services LLC",
+      "po": "PO-2021",
+      "treatment": "digital",
+      "expected_route": "review",
+      "expected_check": "currency",
+      "observed_route": "review",
+      "flagged_checks": [
+        "purchase_order",
+        "currency"
+      ],
+      "passed": true
+    },
+    {
+      "file": "bank-suffix-missing.pdf",
+      "label": "Bank account suffix omitted",
+      "vendor": "Cloud Fern Software Co.",
+      "po": "PO-2022",
+      "treatment": "digital",
+      "expected_route": "review",
+      "expected_check": "bank",
+      "observed_route": "review",
+      "flagged_checks": [
+        "completeness",
+        "bank",
+        "po_line_match"
+      ],
+      "passed": true
+    },
+    {
+      "file": "non-invoice.pdf",
+      "label": "Quote with invoice-like fields",
+      "vendor": "Copper Thicket Foodservice",
+      "po": "PO-2024",
+      "treatment": "digital",
+      "expected_route": "review",
+      "expected_check": "non_invoice_document",
+      "observed_route": "review",
+      "flagged_checks": [
+        "non_invoice_document"
+      ],
+      "passed": true
+    },
+    {
+      "file": "multiple-invoices.pdf",
+      "label": "Two invoices in one PDF",
+      "vendor": "Coral Mill Workplace Furnishings Co.",
+      "po": "PO-2025",
+      "treatment": "digital",
+      "expected_route": "review",
+      "expected_check": "multiple_invoice_numbers",
+      "observed_route": "review",
+      "flagged_checks": [
+        "multiple_invoice_numbers",
+        "line_items"
+      ],
+      "passed": true
+    },
+    {
+      "file": "po-multiple.pdf",
+      "label": "Two competing purchase order references",
+      "vendor": "Crescent March Graphic Studio Inc.",
+      "po": "PO-2026",
+      "treatment": "digital",
+      "expected_route": "review",
+      "expected_check": "po_reference_conflict",
+      "observed_route": "review",
+      "flagged_checks": [
+        "po_reference_conflict"
+      ],
+      "passed": true
+    },
+    {
+      "file": "lookalike-supplier.pdf",
+      "label": "Lookalike supplier name",
+      "vendor": "Crown Alder Data Services Co.",
+      "po": "PO-2027",
+      "treatment": "digital",
+      "expected_route": "review",
+      "expected_check": "vendor",
+      "observed_route": "review",
+      "flagged_checks": [
+        "completeness",
+        "vendor",
+        "bank",
+        "purchase_order"
+      ],
+      "passed": true
+    },
+    {
+      "file": "bank-remit-reordered.pdf",
+      "label": "Landscape milestone layout with a bank-change note",
+      "vendor": "Drift Elm Learning Studio Inc.",
+      "po": "PO-2029",
+      "treatment": "digital",
+      "expected_route": "review",
+      "expected_check": "urgent_bank_change",
+      "observed_route": "review",
+      "flagged_checks": [
+        "completeness",
+        "bank",
+        "urgent_bank_change",
+        "purchase_order",
+        "line_items",
+        "arithmetic"
+      ],
+      "passed": true
+    },
+    {
+      "file": "mixed-language-photo.pdf",
+      "label": "French invoice photographed with shadows",
+      "vendor": "Dune Osprey Data Services Inc.",
+      "po": "PO-2030",
+      "treatment": "phone_photo",
+      "expected_route": "review",
+      "expected_check": null,
+      "observed_route": "review",
+      "flagged_checks": [
+        "completeness",
+        "bank",
+        "invoice_total_selection",
+        "purchase_order",
+        "line_items",
+        "arithmetic"
+      ],
+      "passed": true
+    },
+    {
+      "file": "low-contrast-service.pdf",
+      "label": "Low-contrast service invoice with stacked labels",
+      "vendor": "Echo Orchard Workplace Furnishings Co.",
+      "po": "PO-2032",
+      "treatment": "low_contrast",
+      "expected_route": "review",
+      "expected_check": null,
+      "observed_route": "review",
+      "flagged_checks": [
+        "extraction_evidence",
+        "completeness",
+        "bank",
+        "invoice_total_selection",
+        "purchase_order",
+        "line_items",
+        "arithmetic"
+      ],
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "scenario_id": "competing_po_uploads",
+  "steps": [
+    "Upload two invoices against the same balance simultaneously",
+    "Inspect the committed reservations"
+  ],
+  "expected_outcome": "Reservations never exceed the available balance."
+}

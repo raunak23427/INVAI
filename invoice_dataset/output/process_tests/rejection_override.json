@@ -1,0 +1,9 @@
+{
+  "scenario_id": "rejection_override",
+  "steps": [
+    "Reject an invoice",
+    "Request reversal",
+    "Require a second reviewer before changing final disposition"
+  ],
+  "expected_outcome": "Reversal stays pending until a second distinct reviewer approves."
+}

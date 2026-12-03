@@ -1,0 +1,202 @@
+{
+  "policy_sha256": "c67288fe34874d484468a987d9d3e5ceea0ea74f97f746844200d7a456043e6c",
+  "rules_sha256": "42287196ba616a82c7a247bd77f519e74fec29bdf9bccac357945adc63aff0aa",
+  "reference_sha256": {
+    "vendors.csv": "2a6439660dd07fcc3a5c2d991580f7bbbd20476ff046d7ad6072ae0c0b66cd25",
+    "pos.csv": "3465761fbeff20605782241ed53ddab01b6d4fb14f04d26f0cfa8d0473127b16",
+    "po_lines.csv": "a9162cffcd9688641a5799ec76697fd449fea63792edfee353b8efb2390ab6b8"
+  },
+  "cases": [
+    {
+      "file": "test/0014-a.pdf",
+      "depends_on": [],
+      "processing_order": 42,
+      "sha256": "596a5bc2bd299552cf1de43a2065ec9009397d6f945ad12991146f7d570b3faa"
+    },
+    {
+      "file": "test/0014.pdf",
+      "depends_on": [
+        "test/0014-a.pdf"
+      ],
+      "processing_order": 44,
+      "sha256": "772205441fab23d45e49955ad41a6ee88fef4141e5d351b7637c81e1f7dc735d"
+    },
+    {
+      "file": "test/0028.pdf",
+      "depends_on": [],
+      "processing_order": 86,
+      "sha256": "b7420d0213cdb97d94e85564f95b0c9fca454b0e3b255b5c76ef85413be3e1de"
+    },
+    {
+      "file": "test/0042.pdf",
+      "depends_on": [],
+      "processing_order": 128,
+      "sha256": "a4406c34814159a1e60ff4e4b89a69cdd6d937310bc5aa2aea8a397d73e135cf"
+    },
+    {
+      "file": "test/0067-a.pdf",
+      "depends_on": [],
+      "processing_order": 201,
+      "sha256": "fc0d1ea61399a297f33e79a78b1c8bbf59a21a9c53ceed9baebddbd4b84d3bcf"
+    },
+    {
+      "file": "test/0067-b.pdf",
+      "depends_on": [
+        "test/0067-a.pdf"
+      ],
+      "processing_order": 202,
+      "sha256": "1a1e24a77132aecf5e87bc6bd5f323594a2849c1d88560189e37d58ee8880192"
+    },
+    {
+      "file": "test/0067.pdf",
+      "depends_on": [
+        "test/0067-a.pdf",
+        "test/0067-b.pdf"
+      ],
+      "processing_order": 203,
+      "sha256": "e62c6b3852396df682fdb0f50ac78a78cb2bf4ff448c40b8ae7d0c94eca3c7d9"
+    },
+    {
+      "file": "test/0083.pdf",
+      "depends_on": [],
+      "processing_order": 251,
+      "sha256": "9cef5ce0995a9c65ddd8f17c302a89df73ac8a49256b546dfbe01fc634721ffa"
+    },
+    {
+      "file": "test/0090.pdf",
+      "depends_on": [],
+      "processing_order": 272,
+      "sha256": "3671f08110bcd83c1dbc8101c25cbb711335f77fa46b144618920debe7e03c4c"
+    },
+    {
+      "file": "test/0112.pdf",
+      "depends_on": [],
+      "processing_order": 338,
+      "sha256": "84539ac16b86bd4f0d4d067e1ee59e2f8465f3450d592a3dac9b6f479dc06fdb"
+    },
+    {
+      "file": "test/0117.pdf",
+      "depends_on": [],
+      "processing_order": 353,
+      "sha256": "4193362184653b8ea2d0d7d90488919ecfaad2bd9c8f7211244d61201052e60e"
+    },
+    {
+      "file": "test/0132.pdf",
+      "depends_on": [],
+      "processing_order": 398,
+      "sha256": "51e5756b421079ab509516fefd67e1a15b81e3cb7655650db5d9d1eba6a48a85"
+    },
+    {
+      "file": "test/0146.pdf",
+      "depends_on": [],
+      "processing_order": 440,
+      "sha256": "2b6faaf994a4a69c9001fe971e27bb6df6115ca75c5f521600be17a08696463b"
+    },
+    {
+      "file": "validation/0023.pdf",
+      "depends_on": [],
+      "processing_order": 71,
+      "sha256": "31e63e7cbec54f8ec8bd814bd9bd4feec36b0ac0898a2ee362173b802e40dc8c"
+    },
+    {
+      "file": "validation/0025.pdf",
+      "depends_on": [],
+      "processing_order": 77,
+      "sha256": "6582a324f7259219489e485ca5a4d4069ce0cc14421853fa5b5eb6c622703711"
+    },
+    {
+      "file": "validation/0037.pdf",
+      "depends_on": [],
+      "processing_order": 113,
+      "sha256": "6b9cc483bd4b2df72c56cf7753d95214aef637a0330e8e87b749360530b405d4"
+    },
+    {
+      "file": "validation/0042.pdf",
+      "depends_on": [],
+      "processing_order": 128,
+      "sha256": "19a15ec271924a21cd456c247ecf3d9c253eabb0badf8431fc56ff6bbdcc18ec"
+    },
+    {
+      "file": "validation/0052-a.pdf",
+      "depends_on": [],
+      "processing_order": 156,
+      "sha256": "a8448470242fdf9862688e79e9ad2c70d96947c951c16569969d2cf46e0404c8"
+    },
+    {
+      "file": "validation/0052.pdf",
+      "depends_on": [
+        "validation/0052-a.pdf"
+      ],
+      "processing_order": 158,
+      "sha256": "a0d851bd9301fd1ef95c54fb59dc8ee6dc0967d135ee00d838ea54ece0ddf900"
+    },
+    {
+      "file": "validation/0059-a.pdf",
+      "depends_on": [],
+      "processing_order": 177,
+      "sha256": "f5b684a5d4d9190711c699858624af48706ddb4725deeb56822ede1b277792eb"
+    },
+    {
+      "file": "validation/0059.pdf",
+      "depends_on": [
+        "validation/0059-a.pdf"
+      ],
+      "processing_order": 179,
+      "sha256": "291d187a92abfed91974be3658c72b948b092d6149c8cbbc5c66862c5577934c"
+    },
+    {
+      "file": "validation/0083.pdf",
+      "depends_on": [],
+      "processing_order": 251,
+      "sha256": "ba9d92914b4e521671e0f572de80e9eecf87c9752236d35eaf9952015a6e530d"
+    },
+    {
+      "file": "validation/0089.pdf",
+      "depends_on": [],
+      "processing_order": 269,
+      "sha256": "128dbb3c2ecdab109121a2af4950394becf130505bfbba6d4aa03feade8cc5b4"
+    },
+    {
+      "file": "validation/0103.pdf",
+      "depends_on": [],
+      "processing_order": 311,
+      "sha256": "406101dddc48d2f96cdf4ed3e77a00649f90b11f2a5271da22361bfe669938c1"
+    },
+    {
+      "file": "validation/0104.pdf",
+      "depends_on": [],
+      "processing_order": 314,
+      "sha256": "dc00f3cc9a03bfde5e18e66f9dfe3e5c3531f4c4ffad729252fc2493f5dde97d"
+    },
+    {
+      "file": "validation/0105.pdf",
+      "depends_on": [],
+      "processing_order": 317,
+      "sha256": "af7db0ea14a7fcaf5f286dc7ae9c0f29f1012827dd3e65ee0e267200929d9825"
+    },
+    {
+      "file": "validation/0130.pdf",
+      "depends_on": [],
+      "processing_order": 392,
+      "sha256": "9e97f387eb3173e0444beb3979a18d0ff56735f8883fbdfe582ac7a63bf07d02"
+    },
+    {
+      "file": "validation/0135.pdf",
+      "depends_on": [],
+      "processing_order": 407,
+      "sha256": "f8828e5ded7bcaf06d94c770d40abe10ed1edeb3ec1ef8446402a611cb0c8f40"
+    },
+    {
+      "file": "validation/0140.pdf",
+      "depends_on": [],
+      "processing_order": 422,
+      "sha256": "072d7c26d40f7e87d4dca9002b31bbd0b930f6f6cdb04e87882a71faa69e8d15"
+    },
+    {
+      "file": "validation/0141.pdf",
+      "depends_on": [],
+      "processing_order": 425,
+      "sha256": "9d4fe86f1325d371c5c4ce042432451a053a57d2dc53b819eef57b0557b502c6"
+    }
+  ]
+}

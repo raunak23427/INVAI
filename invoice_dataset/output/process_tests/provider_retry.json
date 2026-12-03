@@ -1,0 +1,8 @@
+{
+  "scenario_id": "provider_retry",
+  "steps": [
+    "Simulate timeout, rate limit and provider outage",
+    "Queue or retry according to policy"
+  ],
+  "expected_outcome": "Transient error remains visible and retry does not create extra records."
+}

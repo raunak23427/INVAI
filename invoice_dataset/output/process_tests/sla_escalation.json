@@ -1,0 +1,8 @@
+{
+  "scenario_id": "sla_escalation",
+  "steps": [
+    "Leave a review pending past SLA",
+    "Run the escalation check"
+  ],
+  "expected_outcome": "Pending invoice is escalated without changing its route."
+}

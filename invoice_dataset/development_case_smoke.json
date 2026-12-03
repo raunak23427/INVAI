@@ -1,0 +1,499 @@
+{
+  "scope": "One representative per development scenario ID; documents may cover more than one ID. This is a smoke check, not a full benchmark.",
+  "scenario_ids": 101,
+  "distinct_fixtures": 32,
+  "decision_matches": 20,
+  "false_approvals": 0,
+  "observed_routes": {
+    "error": 3,
+    "review": 25,
+    "reject": 3,
+    "replay": 1
+  },
+  "cases": [
+    {
+      "file": "dev/0001.png",
+      "codes": [
+        "A1"
+      ],
+      "policy_label": "review",
+      "observed": "error",
+      "flagged_checks": [],
+      "message": "Upload a PDF invoice."
+    },
+    {
+      "file": "dev/0004.pdf",
+      "codes": [
+        "A2"
+      ],
+      "policy_label": "review",
+      "observed": "error",
+      "flagged_checks": [],
+      "message": "The uploaded file is empty."
+    },
+    {
+      "file": "dev/0007.pdf",
+      "codes": [
+        "A3",
+        "A6",
+        "K5"
+      ],
+      "policy_label": "approve",
+      "observed": "error",
+      "flagged_checks": [],
+      "message": "This PDF has 101 pages. The limit is 100; upload the invoice pages only."
+    },
+    {
+      "file": "dev/0010.pdf",
+      "codes": [
+        "A4",
+        "B3"
+      ],
+      "policy_label": "review",
+      "observed": "review",
+      "flagged_checks": [
+        "extraction_evidence",
+        "completeness",
+        "vendor",
+        "bank",
+        "invoice_total_selection",
+        "purchase_order",
+        "line_items",
+        "arithmetic"
+      ]
+    },
+    {
+      "file": "dev/0013.pdf",
+      "codes": [
+        "A5"
+      ],
+      "policy_label": "review",
+      "observed": "reject",
+      "flagged_checks": [
+        "duplicate",
+        "split_document",
+        "currency"
+      ]
+    },
+    {
+      "file": "dev/0016.pdf",
+      "codes": [
+        "A7"
+      ],
+      "policy_label": "review",
+      "observed": "review",
+      "flagged_checks": [
+        "non_invoice_document",
+        "currency"
+      ]
+    },
+    {
+      "file": "dev/0019.pdf",
+      "codes": [
+        "A8",
+        "F2"
+      ],
+      "policy_label": "replay",
+      "observed": "replay",
+      "flagged_checks": []
+    },
+    {
+      "file": "dev/0022.pdf",
+      "codes": [
+        "A9",
+        "B4",
+        "I3",
+        "H4"
+      ],
+      "policy_label": "approve",
+      "observed": "review",
+      "flagged_checks": [
+        "completeness",
+        "purchase_order",
+        "line_items",
+        "arithmetic",
+        "currency"
+      ]
+    },
+    {
+      "file": "dev/0025.pdf",
+      "codes": [
+        "A10",
+        "B2",
+        "G2",
+        "G3",
+        "G10",
+        "H7",
+        "J2",
+        "J3"
+      ],
+      "policy_label": "approve",
+      "observed": "review",
+      "flagged_checks": [
+        "completeness",
+        "vendor",
+        "purchase_order",
+        "line_items",
+        "arithmetic"
+      ]
+    },
+    {
+      "file": "dev/0028.pdf",
+      "codes": [
+        "B5",
+        "B6",
+        "B7"
+      ],
+      "policy_label": "review",
+      "observed": "review",
+      "flagged_checks": [
+        "completeness",
+        "invoice_total_selection",
+        "arithmetic",
+        "currency"
+      ]
+    },
+    {
+      "file": "dev/0031.pdf",
+      "codes": [
+        "C1",
+        "C4",
+        "E2",
+        "H3",
+        "I1"
+      ],
+      "policy_label": "review",
+      "observed": "review",
+      "flagged_checks": [
+        "completeness",
+        "bank",
+        "purchase_order",
+        "arithmetic"
+      ]
+    },
+    {
+      "file": "dev/0034.pdf",
+      "codes": [
+        "C2",
+        "C5",
+        "C10"
+      ],
+      "policy_label": "review",
+      "observed": "review",
+      "flagged_checks": [
+        "completeness",
+        "invoice_number_placeholder",
+        "currency"
+      ]
+    },
+    {
+      "file": "dev/0037.pdf",
+      "codes": [
+        "C7",
+        "E6",
+        "E9",
+        "H6",
+        "H12"
+      ],
+      "policy_label": "review",
+      "observed": "review",
+      "flagged_checks": [
+        "completeness",
+        "po_balance",
+        "invoice_date",
+        "arithmetic",
+        "currency"
+      ]
+    },
+    {
+      "file": "dev/0040.pdf",
+      "codes": [
+        "C8",
+        "G4",
+        "J4",
+        "J5",
+        "J6"
+      ],
+      "policy_label": "review",
+      "observed": "review",
+      "flagged_checks": [
+        "completeness",
+        "purchase_order",
+        "line_items",
+        "currency"
+      ]
+    },
+    {
+      "file": "dev/0043.pdf",
+      "codes": [
+        "D1",
+        "D3",
+        "D9",
+        "E8"
+      ],
+      "policy_label": "reject",
+      "observed": "review",
+      "flagged_checks": [
+        "completeness",
+        "vendor",
+        "bank",
+        "purchase_order",
+        "currency"
+      ]
+    },
+    {
+      "file": "dev/0046.pdf",
+      "codes": [
+        "D2",
+        "D6",
+        "D8"
+      ],
+      "policy_label": "reject",
+      "observed": "reject",
+      "flagged_checks": [
+        "vendor",
+        "currency"
+      ]
+    },
+    {
+      "file": "dev/0049.pdf",
+      "codes": [
+        "D4",
+        "D5",
+        "H11"
+      ],
+      "policy_label": "approve",
+      "observed": "review",
+      "flagged_checks": [
+        "completeness",
+        "vendor",
+        "bank",
+        "purchase_order",
+        "currency"
+      ]
+    },
+    {
+      "file": "dev/0052.pdf",
+      "codes": [
+        "F1",
+        "F9",
+        "C3"
+      ],
+      "policy_label": "reject",
+      "observed": "reject",
+      "flagged_checks": [
+        "vendor",
+        "duplicate"
+      ]
+    },
+    {
+      "file": "dev/0055.pdf",
+      "codes": [
+        "F3",
+        "F4",
+        "F5",
+        "F7"
+      ],
+      "policy_label": "review",
+      "observed": "review",
+      "flagged_checks": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "file": "dev/0058.pdf",
+      "codes": [
+        "F6",
+        "F8"
+      ],
+      "policy_label": "approve",
+      "observed": "review",
+      "flagged_checks": [
+        "currency"
+      ]
+    },
+    {
+      "file": "dev/0061.pdf",
+      "codes": [
+        "G1",
+        "J1",
+        "H9"
+      ],
+      "policy_label": "review",
+      "observed": "review",
+      "flagged_checks": [
+        "completeness",
+        "zero_total",
+        "purchase_order",
+        "line_items",
+        "currency"
+      ]
+    },
+    {
+      "file": "dev/0064.pdf",
+      "codes": [
+        "G5",
+        "G6"
+      ],
+      "policy_label": "review",
+      "observed": "review",
+      "flagged_checks": [
+        "purchase_order",
+        "currency"
+      ]
+    },
+    {
+      "file": "dev/0067.pdf",
+      "codes": [
+        "G8",
+        "G13"
+      ],
+      "policy_label": "review",
+      "observed": "review",
+      "flagged_checks": [
+        "po_balance",
+        "po_line_match",
+        "currency"
+      ]
+    },
+    {
+      "file": "dev/0070.pdf",
+      "codes": [
+        "G9"
+      ],
+      "policy_label": "approve",
+      "observed": "review",
+      "flagged_checks": [
+        "currency"
+      ]
+    },
+    {
+      "file": "dev/0073.pdf",
+      "codes": [
+        "G12"
+      ],
+      "policy_label": "approve",
+      "observed": "review",
+      "flagged_checks": [
+        "completeness",
+        "purchase_order",
+        "currency"
+      ]
+    },
+    {
+      "file": "dev/0076.pdf",
+      "codes": [
+        "G11",
+        "I2",
+        "I4",
+        "I5",
+        "G7"
+      ],
+      "policy_label": "review",
+      "observed": "review",
+      "flagged_checks": [
+        "purchase_order",
+        "currency"
+      ]
+    },
+    {
+      "file": "dev/0079.pdf",
+      "codes": [
+        "H8"
+      ],
+      "policy_label": "review",
+      "observed": "review",
+      "flagged_checks": [
+        "completeness",
+        "credit_note",
+        "arithmetic",
+        "currency"
+      ]
+    },
+    {
+      "file": "dev/0082.pdf",
+      "codes": [
+        "J8",
+        "H1",
+        "H2",
+        "H5",
+        "J9"
+      ],
+      "policy_label": "review",
+      "observed": "review",
+      "flagged_checks": [
+        "completeness",
+        "po_balance",
+        "po_line_match",
+        "line_items",
+        "arithmetic",
+        "currency"
+      ]
+    },
+    {
+      "file": "dev/0085.pdf",
+      "codes": [
+        "K1",
+        "K4",
+        "L",
+        "C6",
+        "D7"
+      ],
+      "policy_label": "review",
+      "observed": "review",
+      "flagged_checks": [
+        "completeness"
+      ]
+    },
+    {
+      "file": "dev/0088.pdf",
+      "codes": [
+        "K2",
+        "K6",
+        "E1",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "policy_label": "review",
+      "observed": "review",
+      "flagged_checks": [
+        "bank",
+        "currency"
+      ]
+    },
+    {
+      "file": "dev/0091.pdf",
+      "codes": [
+        "K3",
+        "K7",
+        "C9",
+        "E7",
+        "H10",
+        "J7"
+      ],
+      "policy_label": "review",
+      "observed": "review",
+      "flagged_checks": [
+        "completeness",
+        "approval_threshold_signal",
+        "po_balance",
+        "arithmetic",
+        "currency"
+      ]
+    },
+    {
+      "file": "dev/0096.pdf",
+      "codes": [
+        "B1"
+      ],
+      "policy_label": "approve",
+      "observed": "review",
+      "flagged_checks": [
+        "po_line_match",
+        "line_items",
+        "currency"
+      ]
+    }
+  ]
+}

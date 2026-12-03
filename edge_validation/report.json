@@ -1,0 +1,276 @@
+{
+  "labeling": "Synthetic policy labels frozen before evaluation. Image-only payable cases assume Tesseract. No independent labeler.",
+  "extractor": "local",
+  "tesseract_available": true,
+  "metrics": {
+    "false_approvals": [
+      0,
+      5
+    ],
+    "clean_approval_recall": [
+      10,
+      10
+    ],
+    "review_rate": [
+      4,
+      15
+    ],
+    "processing_failures": [
+      0,
+      15
+    ],
+    "decision_matches": [
+      15,
+      15
+    ]
+  },
+  "cases": [
+    {
+      "file": "E01.pdf",
+      "layout": "standard",
+      "expected": "approve",
+      "sequence": null,
+      "rationale": "Standard labeled total",
+      "quantities": [
+        2
+      ],
+      "identity": "E01",
+      "vendor": "Northstar Office Supply",
+      "sha256": "9e48c95a1f60e4a60f884104de9fea5ace80ed356cac181fd95d842599caabc0",
+      "actual": "approve",
+      "reasons": []
+    },
+    {
+      "file": "E02.pdf",
+      "layout": "aligned",
+      "expected": "approve",
+      "sequence": null,
+      "rationale": "Equivalent total aligned without a colon",
+      "quantities": [
+        2
+      ],
+      "identity": "E02",
+      "vendor": "Northstar Office Supply",
+      "sha256": "8611208eb0fe98e4638fb9fa22e58d852455b4ab03ea6bcbde04f53f27f6b5e5",
+      "actual": "approve",
+      "reasons": []
+    },
+    {
+      "file": "E03.pdf",
+      "layout": "standard",
+      "expected": "approve",
+      "sequence": null,
+      "rationale": "Exactly four received units",
+      "quantities": [
+        4
+      ],
+      "identity": "E03",
+      "vendor": "Alder Span Workplace Furnishings LLC",
+      "sha256": "1d254b22cbbab45d69e6d3a7e635254ccc47128be0588db94170b5415304083e",
+      "actual": "approve",
+      "reasons": []
+    },
+    {
+      "file": "E04.pdf",
+      "layout": "standard",
+      "expected": "review",
+      "sequence": null,
+      "rationale": "Five units against four received",
+      "quantities": [
+        5
+      ],
+      "identity": "E04",
+      "vendor": "Alder Span Workplace Furnishings LLC",
+      "sha256": "bcc614e23332271806d2a41659033c0361582006964bb3eb46789b2c264db048",
+      "actual": "review",
+      "reasons": [
+        "One or more invoice lines do not match the PO schedule or receiving record; review each comparison."
+      ]
+    },
+    {
+      "file": "E05.pdf",
+      "layout": "standard",
+      "expected": "approve",
+      "sequence": null,
+      "rationale": "Routine remittance and matching suffix",
+      "quantities": [
+        2
+      ],
+      "identity": "E05",
+      "vendor": "Arbor Finch Workplace Furnishings LLC",
+      "sha256": "44f75d080f31505efc0f9baab62d4482300b6c7aea1105e797477eb4a276aa7e",
+      "actual": "approve",
+      "reasons": []
+    },
+    {
+      "file": "E06.pdf",
+      "layout": "standard",
+      "expected": "review",
+      "sequence": null,
+      "rationale": "Wrapped bank-change request and matching suffix",
+      "quantities": [
+        2
+      ],
+      "identity": "E06",
+      "bank_change": true,
+      "vendor": "Arbor Finch Workplace Furnishings LLC",
+      "sha256": "bf06bbfda7d6fc331ef4cc701d7bbdc53d12e6989c762a1cb0dbbf33ac5dcc14",
+      "actual": "review",
+      "reasons": [
+        "The invoice requests a payment-account change. Verify it out of band through a known vendor contact."
+      ]
+    },
+    {
+      "file": "E07.pdf",
+      "layout": "standard",
+      "expected": "approve",
+      "sequence": "duplicates",
+      "rationale": "Original distinct-file duplicate pair",
+      "quantities": [
+        2
+      ],
+      "identity": "E07",
+      "vendor": "Aspen Ledger Printworks Co.",
+      "sha256": "fc0f221ec91d07a1d2fae8e004708efce48de3de2a49f63f07a44bf7c36645d8",
+      "actual": "approve",
+      "reasons": []
+    },
+    {
+      "file": "E08.pdf",
+      "layout": "copy",
+      "expected": "reject",
+      "sequence": "duplicates",
+      "rationale": "Same verified invoice identity, different PDF bytes",
+      "quantities": [
+        2
+      ],
+      "identity": "E07",
+      "vendor": "Aspen Ledger Printworks Co.",
+      "sha256": "1195deae1d73a6bf923168ecf87bf1b9c9d96a1184777078c490a7b648e6322d",
+      "actual": "reject",
+      "reasons": [
+        "Business duplicate: the same verified supplier and invoice number appeared in an earlier run."
+      ]
+    },
+    {
+      "file": "E09.pdf",
+      "layout": "reordered",
+      "expected": "approve",
+      "sequence": null,
+      "rationale": "Wrapped row, amount before rate, separate page",
+      "quantities": [
+        2
+      ],
+      "identity": "E09",
+      "vendor": "Ashen Brook Data Services Co.",
+      "sha256": "ee105ff8e9dbf1e549e663630633ad624fc827dc2c333f185fc9117026ccdfca",
+      "actual": "approve",
+      "reasons": []
+    },
+    {
+      "file": "E10.pdf",
+      "layout": "standard",
+      "expected": "approve",
+      "sequence": null,
+      "rationale": "Tax explicitly included",
+      "quantities": [
+        2
+      ],
+      "identity": "E10",
+      "tax": "12",
+      "tax_treatment": "Tax included in line prices",
+      "vendor": "Ashen Brook Data Services Co.",
+      "sha256": "7dd269b7b415e2eba57f7cd242060e4ba3a162c5d82bf59d428663ee8d9d9dd2",
+      "actual": "approve",
+      "reasons": []
+    },
+    {
+      "file": "E11.pdf",
+      "layout": "standard",
+      "expected": "approve",
+      "sequence": null,
+      "rationale": "Tax explicitly not included",
+      "quantities": [
+        2
+      ],
+      "identity": "E11",
+      "tax": "12",
+      "tax_treatment": "Tax not included",
+      "vendor": "Ashen Brook Data Services Co.",
+      "sha256": "231acae03e1e925703d2e6c82ae0b5a20ac7931ace89e36189ec17273d405572",
+      "actual": "approve",
+      "reasons": []
+    },
+    {
+      "file": "E12.pdf",
+      "layout": "standard",
+      "expected": "review",
+      "sequence": null,
+      "rationale": "EUR invoice against USD PO",
+      "quantities": [
+        2
+      ],
+      "identity": "E12",
+      "currency": "EUR",
+      "vendor": "Ashen Brook Data Services Co.",
+      "sha256": "f6fd00fbc5429ef2f852c8a92f086f3bd14a5570b6281446f6ae1595561a352b",
+      "actual": "review",
+      "reasons": [
+        "Invoice currency does not match PO currency.",
+        "This demo is configured for USD only."
+      ]
+    },
+    {
+      "file": "E13.pdf",
+      "layout": "clean_scan",
+      "expected": "approve",
+      "sequence": null,
+      "rationale": "Readable image-only invoice with OCR available",
+      "quantities": [
+        2
+      ],
+      "identity": "E13",
+      "vendor": "Arbor Finch Workplace Furnishings LLC",
+      "sha256": "4312ddde7abacce6827a1c4954a01eb66e381af77db9363ea6b403c01dea5ab1",
+      "actual": "approve",
+      "reasons": []
+    },
+    {
+      "file": "E14.pdf",
+      "layout": "mixed",
+      "expected": "approve",
+      "sequence": null,
+      "rationale": "Selectable cover and readable scanned invoice page",
+      "quantities": [
+        2
+      ],
+      "identity": "E14",
+      "vendor": "Alder Span Workplace Furnishings LLC",
+      "sha256": "1285baa774f6265ab223f2b1dfd13b403f32245cef7bfcac8fc8b136c06e14f2",
+      "actual": "approve",
+      "reasons": []
+    },
+    {
+      "file": "E15.pdf",
+      "layout": "blurry",
+      "expected": "review",
+      "sequence": null,
+      "rationale": "Undecipherable scan routes to review",
+      "quantities": [
+        2
+      ],
+      "identity": "E15",
+      "vendor": "Aspen Ledger Printworks Co.",
+      "sha256": "9d1ca0ccac48778d8467a685d3aeaa64c78cacc35bdb2c6b0ccb11a2e9863129",
+      "actual": "review",
+      "reasons": [
+        "Unreadable scan: OCR could not read pages 1.",
+        "Missing critical fields: vendor, invoice_number, invoice_date, po_number, currency, subtotal, tax, total, bank_last4",
+        "Vendor was not found in the vendor master.",
+        "Purchase order was not found.",
+        "No line item detail was extracted; verify the invoice breakdown.",
+        "Cannot verify subtotal + tax = total because a value is missing."
+      ]
+    }
+  ]
+}

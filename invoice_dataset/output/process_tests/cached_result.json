@@ -1,0 +1,8 @@
+{
+  "scenario_id": "cached_result",
+  "steps": [
+    "Process a file using vision",
+    "Reuse the same file and model"
+  ],
+  "expected_outcome": "Timeline identifies cached evidence."
+}

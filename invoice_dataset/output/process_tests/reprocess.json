@@ -1,0 +1,8 @@
+{
+  "scenario_id": "reprocess",
+  "steps": [
+    "Process one file",
+    "Reprocess it under a different extraction configuration"
+  ],
+  "expected_outcome": "Existing invoice is reused or reprocessed without self-duplicate."
+}

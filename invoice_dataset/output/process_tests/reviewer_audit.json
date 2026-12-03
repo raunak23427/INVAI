@@ -1,0 +1,9 @@
+{
+  "scenario_id": "reviewer_audit",
+  "steps": [
+    "Route an invoice to Review",
+    "Correct a quoted field",
+    "Approve or reject and reload history"
+  ],
+  "expected_outcome": "Exactly one audited disposition and quoted correction survive reload."
+}

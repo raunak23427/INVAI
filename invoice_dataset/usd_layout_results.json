@@ -1,0 +1,660 @@
+{
+  "summary": {
+    "scope": "Previously seen development fixtures with explicit USD labels. No held-out cases were run.",
+    "clean_approvals_before": 2,
+    "clean_approvals_after": 17,
+    "clean_cases": 33,
+    "false_approvals_after": 0,
+    "exception_cases": 30,
+    "decision_matches_before": 30,
+    "decision_matches_after": 45,
+    "total": 63,
+    "routes": {
+      "error": 2,
+      "review": 38,
+      "reject": 6,
+      "approve": 17
+    }
+  },
+  "cases": [
+    {
+      "file": "dev/0005.pdf",
+      "expected": "review",
+      "before": "error",
+      "after": "error",
+      "checks": []
+    },
+    {
+      "file": "dev/0006.pdf",
+      "expected": "review",
+      "before": "error",
+      "after": "error",
+      "checks": []
+    },
+    {
+      "file": "dev/0010.pdf",
+      "expected": "review",
+      "before": "review",
+      "after": "review",
+      "checks": [
+        "extraction_evidence",
+        "completeness",
+        "vendor",
+        "bank",
+        "invoice_total_selection",
+        "purchase_order",
+        "line_items",
+        "arithmetic"
+      ]
+    },
+    {
+      "file": "dev/0018.pdf",
+      "expected": "review",
+      "before": "review",
+      "after": "review",
+      "checks": [
+        "non_invoice_document"
+      ]
+    },
+    {
+      "file": "dev/0029.pdf",
+      "expected": "review",
+      "before": "review",
+      "after": "review",
+      "checks": [
+        "completeness",
+        "invoice_total_selection",
+        "po_line_match",
+        "line_items",
+        "arithmetic"
+      ]
+    },
+    {
+      "file": "dev/0036.pdf",
+      "expected": "review",
+      "before": "review",
+      "after": "review",
+      "checks": [
+        "completeness",
+        "invoice_number_placeholder"
+      ]
+    },
+    {
+      "file": "dev/0052-a.pdf",
+      "expected": "reject",
+      "before": "reject",
+      "after": "reject",
+      "checks": [
+        "completeness",
+        "vendor",
+        "bank"
+      ]
+    },
+    {
+      "file": "dev/0052.pdf",
+      "expected": "reject",
+      "before": "reject",
+      "after": "reject",
+      "checks": [
+        "vendor",
+        "duplicate"
+      ]
+    },
+    {
+      "file": "dev/0055-a.pdf",
+      "expected": "approve",
+      "before": "approve",
+      "after": "approve",
+      "checks": []
+    },
+    {
+      "file": "dev/0055.pdf",
+      "expected": "review",
+      "before": "review",
+      "after": "review",
+      "checks": [
+        "invoice_revision",
+        "possible_duplicate"
+      ]
+    },
+    {
+      "file": "dev/0056-a.pdf",
+      "expected": "approve",
+      "before": "review",
+      "after": "review",
+      "checks": [
+        "extraction_evidence",
+        "completeness",
+        "invoice_total_selection",
+        "po_line_match",
+        "line_items",
+        "arithmetic"
+      ]
+    },
+    {
+      "file": "dev/0056.pdf",
+      "expected": "review",
+      "before": "review",
+      "after": "review",
+      "checks": [
+        "invoice_revision"
+      ]
+    },
+    {
+      "file": "dev/0059-a.pdf",
+      "expected": "approve",
+      "before": "review",
+      "after": "review",
+      "checks": [
+        "extraction_evidence",
+        "completeness",
+        "invoice_total_selection",
+        "po_line_match",
+        "line_items",
+        "arithmetic"
+      ]
+    },
+    {
+      "file": "dev/0059.pdf",
+      "expected": "approve",
+      "before": "review",
+      "after": "review",
+      "checks": [
+        "extraction_evidence",
+        "completeness",
+        "invoice_total_selection",
+        "po_line_match",
+        "line_items",
+        "arithmetic"
+      ]
+    },
+    {
+      "file": "dev/0063.pdf",
+      "expected": "review",
+      "before": "review",
+      "after": "review",
+      "checks": [
+        "completeness",
+        "zero_total",
+        "purchase_order",
+        "line_items"
+      ]
+    },
+    {
+      "file": "dev/0066.pdf",
+      "expected": "review",
+      "before": "review",
+      "after": "review",
+      "checks": [
+        "purchase_order"
+      ]
+    },
+    {
+      "file": "dev/0085.pdf",
+      "expected": "review",
+      "before": "review",
+      "after": "review",
+      "checks": [
+        "completeness"
+      ]
+    },
+    {
+      "file": "dev/0086.pdf",
+      "expected": "review",
+      "before": "review",
+      "after": "review",
+      "checks": [
+        "completeness",
+        "po_line_match",
+        "arithmetic"
+      ]
+    },
+    {
+      "file": "dev/0087.pdf",
+      "expected": "review",
+      "before": "review",
+      "after": "review",
+      "checks": [
+        "completeness"
+      ]
+    },
+    {
+      "file": "dev/0093.pdf",
+      "expected": "review",
+      "before": "review",
+      "after": "review",
+      "checks": [
+        "completeness",
+        "approval_threshold_signal",
+        "po_balance",
+        "invoice_date",
+        "stale_invoice",
+        "arithmetic"
+      ]
+    },
+    {
+      "file": "dev/0103.pdf",
+      "expected": "approve",
+      "before": "review",
+      "after": "approve",
+      "checks": []
+    },
+    {
+      "file": "dev/0109.pdf",
+      "expected": "approve",
+      "before": "review",
+      "after": "approve",
+      "checks": []
+    },
+    {
+      "file": "dev/0110.pdf",
+      "expected": "approve",
+      "before": "review",
+      "after": "approve",
+      "checks": []
+    },
+    {
+      "file": "dev/0114.pdf",
+      "expected": "approve",
+      "before": "review",
+      "after": "approve",
+      "checks": []
+    },
+    {
+      "file": "dev/0115.pdf",
+      "expected": "approve",
+      "before": "review",
+      "after": "approve",
+      "checks": []
+    },
+    {
+      "file": "dev/0127.pdf",
+      "expected": "approve",
+      "before": "review",
+      "after": "review",
+      "checks": [
+        "completeness"
+      ]
+    },
+    {
+      "file": "dev/0133.pdf",
+      "expected": "approve",
+      "before": "review",
+      "after": "approve",
+      "checks": []
+    },
+    {
+      "file": "dev/0139.pdf",
+      "expected": "approve",
+      "before": "review",
+      "after": "approve",
+      "checks": []
+    },
+    {
+      "file": "dev/0140.pdf",
+      "expected": "approve",
+      "before": "review",
+      "after": "approve",
+      "checks": []
+    },
+    {
+      "file": "dev/0144.pdf",
+      "expected": "approve",
+      "before": "review",
+      "after": "approve",
+      "checks": []
+    },
+    {
+      "file": "dev/0146.pdf",
+      "expected": "approve",
+      "before": "review",
+      "after": "review",
+      "checks": [
+        "po_line_match"
+      ]
+    },
+    {
+      "file": "dev/0152.pdf",
+      "expected": "approve",
+      "before": "review",
+      "after": "review",
+      "checks": [
+        "completeness"
+      ]
+    },
+    {
+      "file": "dev/0161.pdf",
+      "expected": "reject",
+      "before": "reject",
+      "after": "reject",
+      "checks": [
+        "completeness",
+        "vendor"
+      ]
+    },
+    {
+      "file": "dev/0165.pdf",
+      "expected": "reject",
+      "before": "reject",
+      "after": "reject",
+      "checks": [
+        "vendor",
+        "po_line_match"
+      ]
+    },
+    {
+      "file": "dev/0166.pdf",
+      "expected": "reject",
+      "before": "reject",
+      "after": "reject",
+      "checks": [
+        "completeness",
+        "vendor"
+      ]
+    },
+    {
+      "file": "dev/0170.pdf",
+      "expected": "approve",
+      "before": "review",
+      "after": "approve",
+      "checks": []
+    },
+    {
+      "file": "dev/0179.pdf",
+      "expected": "approve",
+      "before": "review",
+      "after": "approve",
+      "checks": []
+    },
+    {
+      "file": "dev/0180.pdf",
+      "expected": "approve",
+      "before": "review",
+      "after": "review",
+      "checks": [
+        "extraction_evidence",
+        "completeness",
+        "invoice_total_selection",
+        "po_line_match",
+        "line_items",
+        "arithmetic"
+      ]
+    },
+    {
+      "file": "dev/0188.pdf",
+      "expected": "approve",
+      "before": "review",
+      "after": "approve",
+      "checks": []
+    },
+    {
+      "file": "dev/0193.pdf",
+      "expected": "approve",
+      "before": "approve",
+      "after": "approve",
+      "checks": []
+    },
+    {
+      "file": "dev/0195.pdf",
+      "expected": "approve",
+      "before": "review",
+      "after": "review",
+      "checks": [
+        "extraction_evidence",
+        "completeness",
+        "invoice_total_selection",
+        "po_line_match",
+        "line_items",
+        "arithmetic"
+      ]
+    },
+    {
+      "file": "dev/0201.pdf",
+      "expected": "approve",
+      "before": "review",
+      "after": "review",
+      "checks": [
+        "extraction_evidence",
+        "completeness",
+        "invoice_total_selection",
+        "po_line_match",
+        "line_items",
+        "arithmetic"
+      ]
+    },
+    {
+      "file": "dev/0206.pdf",
+      "expected": "approve",
+      "before": "review",
+      "after": "review",
+      "checks": [
+        "completeness"
+      ]
+    },
+    {
+      "file": "dev/0207.pdf",
+      "expected": "approve",
+      "before": "review",
+      "after": "review",
+      "checks": [
+        "po_line_match"
+      ]
+    },
+    {
+      "file": "dev/0208.pdf",
+      "expected": "approve",
+      "before": "review",
+      "after": "approve",
+      "checks": []
+    },
+    {
+      "file": "dev/0210.pdf",
+      "expected": "approve",
+      "before": "review",
+      "after": "review",
+      "checks": [
+        "extraction_evidence",
+        "completeness",
+        "invoice_total_selection",
+        "po_line_match",
+        "line_items",
+        "arithmetic"
+      ]
+    },
+    {
+      "file": "dev/0222.pdf",
+      "expected": "approve",
+      "before": "review",
+      "after": "review",
+      "checks": [
+        "extraction_evidence",
+        "completeness",
+        "invoice_total_selection",
+        "po_line_match",
+        "line_items",
+        "arithmetic"
+      ]
+    },
+    {
+      "file": "dev/0223.pdf",
+      "expected": "approve",
+      "before": "review",
+      "after": "approve",
+      "checks": []
+    },
+    {
+      "file": "dev/0229.pdf",
+      "expected": "approve",
+      "before": "review",
+      "after": "review",
+      "checks": [
+        "po_line_match"
+      ]
+    },
+    {
+      "file": "dev/0232.pdf",
+      "expected": "approve",
+      "before": "review",
+      "after": "review",
+      "checks": [
+        "completeness",
+        "vendor",
+        "purchase_order",
+        "line_items",
+        "arithmetic"
+      ]
+    },
+    {
+      "file": "dev/0240.pdf",
+      "expected": "review",
+      "before": "review",
+      "after": "review",
+      "checks": [
+        "completeness"
+      ]
+    },
+    {
+      "file": "dev/0250.pdf",
+      "expected": "review",
+      "before": "review",
+      "after": "review",
+      "checks": [
+        "completeness",
+        "vendor",
+        "purchase_order",
+        "line_items",
+        "arithmetic"
+      ]
+    },
+    {
+      "file": "dev/0256.pdf",
+      "expected": "review",
+      "before": "review",
+      "after": "review",
+      "checks": [
+        "completeness",
+        "vendor",
+        "purchase_order",
+        "line_items",
+        "arithmetic"
+      ]
+    },
+    {
+      "file": "dev/0272.pdf",
+      "expected": "review",
+      "before": "review",
+      "after": "review",
+      "checks": [
+        "completeness",
+        "po_balance",
+        "invoice_date",
+        "arithmetic"
+      ]
+    },
+    {
+      "file": "dev/0276.pdf",
+      "expected": "approve",
+      "before": "review",
+      "after": "approve",
+      "checks": []
+    },
+    {
+      "file": "dev/0290.pdf",
+      "expected": "approve",
+      "before": "review",
+      "after": "review",
+      "checks": [
+        "completeness",
+        "purchase_order",
+        "line_items",
+        "arithmetic"
+      ]
+    },
+    {
+      "file": "dev/0297.pdf",
+      "expected": "reject",
+      "before": "reject",
+      "after": "reject",
+      "checks": [
+        "vendor"
+      ]
+    },
+    {
+      "file": "dev/0300.pdf",
+      "expected": "review",
+      "before": "review",
+      "after": "review",
+      "checks": [
+        "purchase_order"
+      ]
+    },
+    {
+      "file": "dev/0304.pdf",
+      "expected": "review",
+      "before": "review",
+      "after": "review",
+      "checks": [
+        "completeness",
+        "vendor",
+        "purchase_order",
+        "line_items",
+        "arithmetic"
+      ]
+    },
+    {
+      "file": "dev/0307.pdf",
+      "expected": "review",
+      "before": "review",
+      "after": "review",
+      "checks": [
+        "completeness",
+        "bank",
+        "invoice_total_selection",
+        "po_line_match",
+        "line_items",
+        "arithmetic"
+      ]
+    },
+    {
+      "file": "dev/0330.pdf",
+      "expected": "review",
+      "before": "review",
+      "after": "review",
+      "checks": [
+        "completeness",
+        "approval_threshold_signal",
+        "po_balance",
+        "arithmetic"
+      ]
+    },
+    {
+      "file": "dev/0331.pdf",
+      "expected": "review",
+      "before": "review",
+      "after": "review",
+      "checks": [
+        "completeness",
+        "vendor",
+        "bank",
+        "invoice_total_selection",
+        "purchase_order",
+        "arithmetic"
+      ]
+    },
+    {
+      "file": "dev/0337.pdf",
+      "expected": "review",
+      "before": "review",
+      "after": "review",
+      "checks": [
+        "extraction_evidence",
+        "completeness",
+        "invoice_number_placeholder",
+        "invoice_total_selection",
+        "po_line_match",
+        "line_items",
+        "arithmetic"
+      ]
+    }
+  ]
+}

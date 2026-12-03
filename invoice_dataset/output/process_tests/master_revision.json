@@ -1,0 +1,9 @@
+{
+  "scenario_id": "master_revision",
+  "steps": [
+    "Save an invoice decision",
+    "Change PO or supplier master",
+    "Check the saved snapshot and reprocess"
+  ],
+  "expected_outcome": "Original decision is retained and the replay uses current master data."
+}

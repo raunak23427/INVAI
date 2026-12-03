@@ -1,0 +1,12 @@
+.git
+.env
+.env.*
+.streamlit/secrets.toml
+*.db
+*.db-*
+**/__pycache__
+.venv
+.vercel
+invoice_dataset.zip
+judge_demo_backup.webm
+invoice_dataset/extraction_audit/independent_review_packet.zip

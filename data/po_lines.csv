@@ -1,0 +1,414 @@
+po_number,line_number,item_code,description,category,quantity_ordered,unit,unit_price,line_total,quantity_received,receipt_or_service_reference,line_status,receiving_required,quantity_invoiced_before_app
+PO-1001,1,NS-PPR-10,"Premium copy paper, 10-ream carton",Office supplies,24,cartons,82.50,1980.00,8,RC-881,open,true,0
+PO-1001,2,NS-PEN-02,"Retractable blue pens, box of 24",Office supplies,36,boxes,18.00,648.00,4,RC-881,open,true,0
+PO-1001,3,NS-NBK-01,"A4 ruled notebooks, pack of 5",Office supplies,50,packs,12.80,640.00,10,RC-881,open,true,0
+PO-1001,4,NS-INK-04,Black laser toner cartridge,Print consumables,12,cartridges,60.00,720.00,2,RC-881,open,true,0
+PO-1002,1,BO-SEAT-01,Enterprise platform user seats,Software subscription,20,seat-months,165.00,3300.00,10,SRV-BO-2026-11,not_applicable,false,
+PO-1002,2,BO-STOR-10,"Secure storage, 10 TB monthly allocation",Cloud storage,12,TB-months,141.67,1700.00,2,SRV-BO-2026-11,not_applicable,false,
+PO-1003,1,HL-LTL-01,Regional less-than-truckload shipments,Freight service,16,shipments,350.00,5600.00,14,RCV-HL-410,received,true,
+PO-1003,2,HL-FUEL-02,Fuel surcharge per documented route,Accessorial charge,16,shipments,100.00,1600.00,14,RCV-HL-410,received,true,
+PO-1003,3,HL-PAL-01,Pallet handling and dock service,Handling,8,pallets,100.00,800.00,8,RCV-HL-410,received,true,
+PO-1004,1,MP-LBL-04,"Thermal shipping labels, case of 12 rolls",Packaging,12,cases,48.00,576.00,0,,pending,true,0
+PO-1004,2,MP-FLD-02,"Reinforced document folders, carton",Office supplies,20,cartons,32.00,640.00,0,,pending,true,0
+PO-1004,3,MP-TAP-01,"Tamper-evident packing tape, case",Packaging,18,cases,28.00,504.00,0,,pending,true,0
+PO-1005,1,RF-HVAC-01,"Preventive HVAC inspection, Oakland site",Facilities service,4,visits,1800.00,7200.00,0,,not_started,true,0
+PO-1005,2,RF-FILT-02,Air filter replacement allowance,Maintenance material,12,sets,150.00,1800.00,0,,not_started,true,0
+PO-1005,3,RF-REPORT-01,Quarterly compliance and service report,Documentation,4,reports,250.00,1000.00,0,,not_started,true,0
+PO-1006,1,NS-CONF-01,Conference room display and mounting kit,Office equipment,4,kits,650.00,2600.00,4,RC-NS-1006,received_and_closed,true,0
+PO-1007,1,BO-TRN-01,Secure cloud development course seats,Training subscription,12,seats,120.00,1440.00,0,,not_applicable,false,0
+PO-1007,2,BO-LAB-01,Hands-on lab environment access,Training service,12,seat-months,30.00,360.00,0,,not_applicable,false,0
+PO-1008,1,HL-EAST-01,Scheduled East Bay route delivery,Freight service,10,deliveries,300.00,3000.00,4,RCV-HL-408,partial,true,
+PO-1008,2,HL-LIFT-01,Lift-gate service when pre-authorized,Accessorial charge,5,uses,100.00,500.00,2,RCV-HL-408,partial,true,
+PO-1009,1,MP-TNR-01,Black laser toner cartridge replacement,Print consumables,10,cartridges,62.00,620.00,0,,pending,true,0
+PO-1009,2,MP-DRM-02,Printer imaging drum kit,Print consumables,2,kits,140.00,280.00,0,,pending,true,0
+PO-1010,1,RF-HVAC-02,Quarterly HVAC inspection visit,Facilities service,4,visits,950.00,3800.00,2,WO-1010-A,partial,true,
+PO-1010,2,RF-AIR-03,Coil cleaning and airflow balance,Maintenance labor,2,services,850.00,1700.00,1,WO-1010-B,partial,true,
+PO-1010,3,RF-TEST-01,Safety and controls test report,Inspection,2,reports,500.00,1000.00,1,WO-1010-B,partial,true,
+PO-2001,1,S007-01,Ergonomic chair,Office furniture and fixtures,6,chairs,186.00,1116.00,4,RCV-007-01,open,true,0
+PO-2001,2,S007-02,Height adjustable desk base,Office furniture and fixtures,17,units,209.25,3557.25,5,RCV-007-02,open,true,0
+PO-2002,1,S008-01,Ergonomic chair,Office furniture and fixtures,25,chairs,185.75,4643.75,6,RCV-008-01,open,true,0
+PO-2002,2,S008-02,Height adjustable desk base,Office furniture and fixtures,21,units,210.50,4420.50,6,RCV-008-02,open,true,0
+PO-2003,1,S009-01,Indexing job,Data reporting and digitization,10,jobs,121.00,1210.00,,SVC-009-01,open,false,0
+PO-2003,2,S009-02,Validation report,Data reporting and digitization,19,reports,90.75,1724.25,,SVC-009-02,open,false,0
+PO-2004,1,S010-01,Product sheet print lot,Commercial printing and labels,12,lots,94.50,1134.00,8,RCV-010-01,open,true,0
+PO-2004,2,S010-02,Label proof set,Commercial printing and labels,25,sets,39.75,993.75,11,RCV-010-02,open,true,0
+PO-2005,1,S011-01,Preventive maintenance visit,Building inspection and maintenance,16,visits,225.75,3612.00,5,RCV-011-01,open,true,0
+PO-2005,2,S011-02,Equipment inspection,Building inspection and maintenance,17,inspections,86.75,1474.75,17,RCV-011-02,open,true,0
+PO-2006,1,S012-01,Ergonomic chair,Office furniture and fixtures,23,chairs,204.50,4703.50,17,RCV-012-01,open,true,0
+PO-2006,2,S012-02,Height adjustable desk base,Office furniture and fixtures,22,units,209.50,4609.00,4,RCV-012-02,open,true,0
+PO-2007,1,S013-01,Site sampling visit,Environmental field services,13,visits,193.50,2515.50,8,RCV-013-01,open,true,0
+PO-2007,2,S013-02,Water quality field panel,Environmental field services,12,panels,133.00,1596.00,3,RCV-013-02,open,true,0
+PO-2008,1,S014-01,Three pole relay,Electrical fittings and controls,16,units,63.25,1012.00,16,RCV-014-01,open,true,0
+PO-2008,2,S014-02,Industrial cable reel,Electrical fittings and controls,11,reels,166.25,1828.75,9,RCV-014-02,open,true,0
+PO-2009,1,S015-01,Layout production brief,Creative production and design,19,briefs,157.25,2987.75,,SVC-015-01,open,false,0
+PO-2009,2,S015-02,Campaign asset revision,Creative production and design,9,revisions,85.50,769.50,,SVC-015-02,open,false,0
+PO-2010,1,S016-01,Regional pallet delivery,Freight and delivery services,12,deliveries,234.75,2817.00,11,RCV-016-01,open,true,0
+PO-2010,2,S016-02,Liftgate handling,Freight and delivery services,12,stops,52.75,633.00,6,RCV-016-02,open,true,0
+PO-2011,1,S017-01,Sample vial case,Laboratory consumables,23,cases,78.00,1794.00,9,RCV-017-01,closed,true,0
+PO-2011,2,S017-02,Calibration solution set,Laboratory consumables,24,sets,102.75,2466.00,14,RCV-017-02,closed,true,0
+PO-2012,1,S018-01,Three pole relay,Electrical fittings and controls,23,units,59.25,1362.75,14,RCV-018-01,open,true,0
+PO-2012,2,S018-02,Industrial cable reel,Electrical fittings and controls,12,reels,161.25,1935.00,5,RCV-018-02,open,true,0
+PO-2013,1,S019-01,Indexing job,Data reporting and digitization,18,jobs,125.75,2263.50,,SVC-019-01,open,false,0
+PO-2013,2,S019-02,Validation report,Data reporting and digitization,21,reports,80.00,1680.00,,SVC-019-02,open,false,0
+PO-2014,1,S020-01,Product sheet print lot,Commercial printing and labels,24,lots,86.50,2076.00,17,RCV-020-01,open,true,0
+PO-2014,2,S020-02,Label proof set,Commercial printing and labels,7,sets,39.50,276.50,4,RCV-020-02,open,true,0
+PO-2015,1,S021-01,Product sheet print lot,Commercial printing and labels,11,lots,101.50,1116.50,3,RCV-021-01,open,true,0
+PO-2015,2,S021-02,Label proof set,Commercial printing and labels,12,sets,38.00,456.00,5,RCV-021-02,open,true,0
+PO-2016,1,S022-01,Aluminum channel bundle,Fabricated metal stock,21,bundles,162.50,3412.50,17,RCV-022-01,open,true,0
+PO-2016,2,S022-02,Stainless bracket set,Fabricated metal stock,17,sets,89.50,1521.50,5,RCV-022-02,open,true,0
+PO-2017,1,S023-01,Bearing assembly kit,Industrial consumables,14,kits,86.00,1204.00,8,RCV-023-01,open,true,0
+PO-2017,2,S023-02,Machine guard panel,Industrial consumables,6,panels,137.75,826.50,3,RCV-023-02,open,true,0
+PO-2018,1,S024-01,Ergonomic chair,Office furniture and fixtures,17,chairs,185.25,3149.25,13,RCV-024-01,open,true,0
+PO-2018,2,S024-02,Height adjustable desk base,Office furniture and fixtures,24,units,225.50,5412.00,11,RCV-024-02,open,true,0
+PO-2019,1,S025-01,Double wall carton pack,Packaging and shipping materials,22,packs,28.25,621.50,13,RCV-025-01,open,true,0
+PO-2019,2,S025-02,Tamper resistant seal roll,Packaging and shipping materials,17,rolls,23.50,399.50,12,RCV-025-02,open,true,0
+PO-2020,1,S026-01,Workshop facilitation,Training and instructional design,20,sessions,259.00,5180.00,,SVC-026-01,open,false,0
+PO-2020,2,S026-02,Participant materials pack,Training and instructional design,20,packs,39.50,790.00,,SVC-026-02,open,false,0
+PO-2021,1,S027-01,Preventive maintenance visit,Building inspection and maintenance,6,visits,212.50,1275.00,3,RCV-027-01,open,true,0
+PO-2021,2,S027-02,Equipment inspection,Building inspection and maintenance,23,inspections,86.50,1989.50,5,RCV-027-02,open,true,0
+PO-2022,1,S028-01,Reporting workspace access,Software licensing and support,25,seat-month,45.75,1143.75,,SVC-028-01,open,false,0
+PO-2022,2,S028-02,Support workspace access,Software licensing and support,24,seat-month,61.00,1464.00,,SVC-028-02,open,false,0
+PO-2023,1,S029-01,Ergonomic chair,Office furniture and fixtures,10,chairs,205.25,2052.50,8,RCV-029-01,closed,true,0
+PO-2023,2,S029-02,Height adjustable desk base,Office furniture and fixtures,22,units,213.75,4702.50,17,RCV-029-02,closed,true,0
+PO-2024,1,S030-01,Compostable serviceware case,Breakroom and catering supplies,9,cases,58.25,524.25,7,RCV-030-01,open,true,0
+PO-2024,2,S030-02,Reusable tray set,Breakroom and catering supplies,22,sets,76.50,1683.00,10,RCV-030-02,open,true,0
+PO-2025,1,S031-01,Ergonomic chair,Office furniture and fixtures,13,chairs,206.00,2678.00,7,RCV-031-01,open,true,0
+PO-2025,2,S031-02,Height adjustable desk base,Office furniture and fixtures,8,units,220.00,1760.00,5,RCV-031-02,open,true,0
+PO-2026,1,S032-01,Layout production brief,Creative production and design,24,briefs,169.75,4074.00,,SVC-032-01,open,false,0
+PO-2026,2,S032-02,Campaign asset revision,Creative production and design,7,revisions,83.00,581.00,,SVC-032-02,open,false,0
+PO-2027,1,S033-01,Indexing job,Data reporting and digitization,19,jobs,119.50,2270.50,,SVC-033-01,open,false,0
+PO-2027,2,S033-02,Validation report,Data reporting and digitization,19,reports,72.50,1377.50,,SVC-033-02,open,false,0
+PO-2028,1,S034-01,Fall protection kit,Worksite safety equipment,8,kits,124.75,998.00,5,RCV-034-01,closed,true,0
+PO-2028,2,S034-02,Eye protection case,Worksite safety equipment,14,cases,49.75,696.50,10,RCV-034-02,closed,true,0
+PO-2029,1,S035-01,Workshop facilitation,Training and instructional design,11,sessions,261.75,2879.25,,SVC-035-01,open,false,0
+PO-2029,2,S035-02,Participant materials pack,Training and instructional design,16,packs,25.75,412.00,,SVC-035-02,open,false,0
+PO-2030,1,S036-01,Indexing job,Data reporting and digitization,17,jobs,119.75,2035.75,,SVC-036-01,open,false,0
+PO-2030,2,S036-02,Validation report,Data reporting and digitization,14,reports,84.50,1183.00,,SVC-036-02,open,false,0
+PO-2031,1,S037-01,Sample vial case,Laboratory consumables,19,cases,78.75,1496.25,5,RCV-037-01,closed,true,0
+PO-2031,2,S037-02,Calibration solution set,Laboratory consumables,11,sets,104.25,1146.75,10,RCV-037-02,closed,true,0
+PO-2032,1,S038-01,Ergonomic chair,Office furniture and fixtures,10,chairs,203.50,2035.00,7,RCV-038-01,open,true,0
+PO-2032,2,S038-02,Height adjustable desk base,Office furniture and fixtures,23,units,216.50,4979.50,7,RCV-038-02,open,true,0
+PO-2033,1,S039-01,Site sampling visit,Environmental field services,7,visits,184.00,1288.00,3,RCV-039-01,open,true,0
+PO-2033,2,S039-02,Water quality field panel,Environmental field services,12,panels,135.75,1629.00,10,RCV-039-02,open,true,0
+PO-2034,1,S040-01,Fall protection kit,Worksite safety equipment,12,kits,123.00,1476.00,7,RCV-040-01,open,true,0
+PO-2034,2,S040-02,Eye protection case,Worksite safety equipment,17,cases,57.75,981.75,6,RCV-040-02,open,true,0
+PO-2035,1,S041-01,Bearing assembly kit,Industrial consumables,24,kits,80.00,1920.00,4,RCV-041-01,open,true,0
+PO-2035,2,S041-02,Machine guard panel,Industrial consumables,18,panels,152.75,2749.50,18,RCV-041-02,open,true,0
+PO-2036,1,S042-01,Indexing job,Data reporting and digitization,15,jobs,120.25,1803.75,,SVC-042-01,open,false,0
+PO-2036,2,S042-02,Validation report,Data reporting and digitization,17,reports,95.25,1619.25,,SVC-042-02,open,false,0
+PO-2037,1,S043-01,Aluminum channel bundle,Fabricated metal stock,9,bundles,149.25,1343.25,6,RCV-043-01,open,true,0
+PO-2037,2,S043-02,Stainless bracket set,Fabricated metal stock,20,sets,103.75,2075.00,17,RCV-043-02,open,true,0
+PO-2038,1,S044-01,Aluminum channel bundle,Fabricated metal stock,13,bundles,156.75,2037.75,9,RCV-044-01,open,true,0
+PO-2038,2,S044-02,Stainless bracket set,Fabricated metal stock,9,sets,93.25,839.25,6,RCV-044-02,open,true,0
+PO-2039,1,S045-01,Regional pallet delivery,Freight and delivery services,12,deliveries,225.75,2709.00,6,RCV-045-01,open,true,0
+PO-2039,2,S045-02,Liftgate handling,Freight and delivery services,13,stops,56.25,731.25,10,RCV-045-02,open,true,0
+PO-2040,1,S046-01,Sample vial case,Laboratory consumables,13,cases,76.75,997.75,8,RCV-046-01,open,true,0
+PO-2040,2,S046-02,Calibration solution set,Laboratory consumables,9,sets,101.00,909.00,7,RCV-046-02,open,true,0
+PO-2041,1,S047-01,Three pole relay,Electrical fittings and controls,24,units,75.50,1812.00,4,RCV-047-01,open,true,0
+PO-2041,2,S047-02,Industrial cable reel,Electrical fittings and controls,20,reels,147.25,2945.00,8,RCV-047-02,open,true,0
+PO-2042,1,S048-01,Three pole relay,Electrical fittings and controls,24,units,70.75,1698.00,9,RCV-048-01,open,true,0
+PO-2042,2,S048-02,Industrial cable reel,Electrical fittings and controls,21,reels,164.00,3444.00,15,RCV-048-02,open,true,0
+PO-2043,1,S049-01,Site sampling visit,Environmental field services,18,visits,194.50,3501.00,13,RCV-049-01,open,true,0
+PO-2043,2,S049-02,Water quality field panel,Environmental field services,17,panels,130.00,2210.00,8,RCV-049-02,open,true,0
+PO-2044,1,S050-01,Fall protection kit,Worksite safety equipment,19,kits,134.50,2555.50,17,RCV-050-01,open,true,0
+PO-2044,2,S050-02,Eye protection case,Worksite safety equipment,15,cases,49.50,742.50,11,RCV-050-02,open,true,0
+PO-2045,1,S051-01,Preventive maintenance visit,Building inspection and maintenance,9,visits,212.75,1914.75,6,RCV-051-01,closed,true,0
+PO-2045,2,S051-02,Equipment inspection,Building inspection and maintenance,14,inspections,101.75,1424.50,11,RCV-051-02,closed,true,0
+PO-2046,1,S052-01,Bearing assembly kit,Industrial consumables,15,kits,83.75,1256.25,6,RCV-052-01,open,true,0
+PO-2046,2,S052-02,Machine guard panel,Industrial consumables,24,panels,157.75,3786.00,4,RCV-052-02,open,true,0
+PO-2047,1,S053-01,Indexing job,Data reporting and digitization,16,jobs,133.25,2132.00,,SVC-053-01,open,false,0
+PO-2047,2,S053-02,Validation report,Data reporting and digitization,7,reports,72.00,504.00,,SVC-053-02,open,false,0
+PO-2048,1,S054-01,Bearing assembly kit,Industrial consumables,11,kits,94.00,1034.00,4,RCV-054-01,open,true,0
+PO-2048,2,S054-02,Machine guard panel,Industrial consumables,7,panels,153.75,1076.25,7,RCV-054-02,open,true,0
+PO-2049,1,S055-01,Indexing job,Data reporting and digitization,13,jobs,121.25,1576.25,,SVC-055-01,open,false,0
+PO-2049,2,S055-02,Validation report,Data reporting and digitization,10,reports,91.25,912.50,,SVC-055-02,open,false,0
+PO-2050,1,S056-01,Sample vial case,Laboratory consumables,10,cases,67.50,675.00,5,RCV-056-01,open,true,0
+PO-2050,2,S056-02,Calibration solution set,Laboratory consumables,17,sets,120.25,2044.25,17,RCV-056-02,open,true,0
+PO-2051,1,S057-01,Fall protection kit,Worksite safety equipment,6,kits,143.75,862.50,6,RCV-057-01,open,true,0
+PO-2051,2,S057-02,Eye protection case,Worksite safety equipment,11,cases,59.75,657.25,10,RCV-057-02,open,true,0
+PO-2052,1,S058-01,Fall protection kit,Worksite safety equipment,25,kits,141.50,3537.50,15,RCV-058-01,closed,true,0
+PO-2052,2,S058-02,Eye protection case,Worksite safety equipment,22,cases,54.50,1199.00,13,RCV-058-02,closed,true,0
+PO-2053,1,S059-01,Workshop facilitation,Training and instructional design,11,sessions,258.75,2846.25,,SVC-059-01,open,false,0
+PO-2053,2,S059-02,Participant materials pack,Training and instructional design,11,packs,33.25,365.75,,SVC-059-02,open,false,0
+PO-2054,1,S060-01,Compostable serviceware case,Breakroom and catering supplies,25,cases,65.25,1631.25,14,RCV-060-01,open,true,0
+PO-2054,2,S060-02,Reusable tray set,Breakroom and catering supplies,10,sets,73.25,732.50,9,RCV-060-02,open,true,0
+PO-2055,1,S061-01,Preventive maintenance visit,Building inspection and maintenance,14,visits,216.00,3024.00,13,RCV-061-01,open,true,0
+PO-2055,2,S061-02,Equipment inspection,Building inspection and maintenance,18,inspections,100.25,1804.50,3,RCV-061-02,open,true,0
+PO-2056,1,S062-01,Preventive maintenance visit,Building inspection and maintenance,6,visits,210.75,1264.50,5,RCV-062-01,open,true,0
+PO-2056,2,S062-02,Equipment inspection,Building inspection and maintenance,17,inspections,88.50,1504.50,14,RCV-062-02,open,true,0
+PO-2057,1,S063-01,Indexing job,Data reporting and digitization,20,jobs,135.25,2705.00,,SVC-063-01,open,false,0
+PO-2057,2,S063-02,Validation report,Data reporting and digitization,12,reports,72.75,873.00,,SVC-063-02,open,false,0
+PO-2058,1,S064-01,Product sheet print lot,Commercial printing and labels,17,lots,77.00,1309.00,5,RCV-064-01,open,true,0
+PO-2058,2,S064-02,Label proof set,Commercial printing and labels,22,sets,46.50,1023.00,18,RCV-064-02,open,true,0
+PO-2059,1,S065-01,Sample vial case,Laboratory consumables,12,cases,86.00,1032.00,5,RCV-065-01,open,true,0
+PO-2059,2,S065-02,Calibration solution set,Laboratory consumables,12,sets,116.50,1398.00,11,RCV-065-02,open,true,0
+PO-2060,1,S066-01,Workshop facilitation,Training and instructional design,15,sessions,255.75,3836.25,,SVC-066-01,open,false,0
+PO-2060,2,S066-02,Participant materials pack,Training and instructional design,22,packs,42.50,935.00,,SVC-066-02,open,false,0
+PO-2061,1,S067-01,Product sheet print lot,Commercial printing and labels,20,lots,81.50,1630.00,17,RCV-067-01,open,true,0
+PO-2061,2,S067-02,Label proof set,Commercial printing and labels,25,sets,49.00,1225.00,6,RCV-067-02,open,true,0
+PO-2062,1,S068-01,Workshop facilitation,Training and instructional design,9,sessions,269.75,2427.75,,SVC-068-01,closed,false,0
+PO-2062,2,S068-02,Participant materials pack,Training and instructional design,23,packs,49.25,1132.75,,SVC-068-02,closed,false,0
+PO-2063,1,S069-01,Fall protection kit,Worksite safety equipment,16,kits,137.00,2192.00,4,RCV-069-01,open,true,0
+PO-2063,2,S069-02,Eye protection case,Worksite safety equipment,21,cases,39.50,829.50,19,RCV-069-02,open,true,0
+PO-2064,1,S070-01,Product sheet print lot,Commercial printing and labels,7,lots,82.25,575.75,5,RCV-070-01,open,true,0
+PO-2064,2,S070-02,Label proof set,Commercial printing and labels,22,sets,42.50,935.00,11,RCV-070-02,open,true,0
+PO-2065,1,S071-01,Reporting workspace access,Software licensing and support,8,seat-month,50.25,402.00,,SVC-071-01,open,false,0
+PO-2065,2,S071-02,Support workspace access,Software licensing and support,10,seat-month,58.00,580.00,,SVC-071-02,open,false,0
+PO-2066,1,S072-01,Reporting workspace access,Software licensing and support,19,seat-month,43.75,831.25,,SVC-072-01,open,false,0
+PO-2066,2,S072-02,Support workspace access,Software licensing and support,25,seat-month,74.00,1850.00,,SVC-072-02,open,false,0
+PO-2067,1,S073-01,Double wall carton pack,Packaging and shipping materials,24,packs,16.50,396.00,7,RCV-073-01,open,true,0
+PO-2067,2,S073-02,Tamper resistant seal roll,Packaging and shipping materials,17,rolls,21.75,369.75,5,RCV-073-02,open,true,0
+PO-2068,1,S074-01,Three pole relay,Electrical fittings and controls,20,units,61.75,1235.00,20,RCV-074-01,closed,true,0
+PO-2068,2,S074-02,Industrial cable reel,Electrical fittings and controls,19,reels,142.50,2707.50,15,RCV-074-02,closed,true,0
+PO-2069,1,S075-01,Sample vial case,Laboratory consumables,23,cases,74.00,1702.00,9,RCV-075-01,open,true,0
+PO-2069,2,S075-02,Calibration solution set,Laboratory consumables,16,sets,122.00,1952.00,8,RCV-075-02,open,true,0
+PO-2070,1,S076-01,Layout production brief,Creative production and design,21,briefs,159.00,3339.00,,SVC-076-01,open,false,0
+PO-2070,2,S076-02,Campaign asset revision,Creative production and design,18,revisions,68.75,1237.50,,SVC-076-02,open,false,0
+PO-2071,1,S077-01,Reporting workspace access,Software licensing and support,8,seat-month,30.75,246.00,,SVC-077-01,open,false,0
+PO-2071,2,S077-02,Support workspace access,Software licensing and support,24,seat-month,49.50,1188.00,,SVC-077-02,open,false,0
+PO-2072,1,S078-01,Layout production brief,Creative production and design,23,briefs,180.00,4140.00,,SVC-078-01,open,false,0
+PO-2072,2,S078-02,Campaign asset revision,Creative production and design,8,revisions,86.75,694.00,,SVC-078-02,open,false,0
+PO-2073,1,S079-01,Workshop facilitation,Training and instructional design,19,sessions,273.25,5191.75,,SVC-079-01,open,false,0
+PO-2073,2,S079-02,Participant materials pack,Training and instructional design,15,packs,30.25,453.75,,SVC-079-02,open,false,0
+PO-2074,1,S080-01,Three pole relay,Electrical fittings and controls,14,units,66.50,931.00,14,RCV-080-01,open,true,0
+PO-2074,2,S080-02,Industrial cable reel,Electrical fittings and controls,10,reels,150.00,1500.00,5,RCV-080-02,open,true,0
+PO-2075,1,S081-01,Product sheet print lot,Commercial printing and labels,25,lots,98.75,2468.75,8,RCV-081-01,open,true,0
+PO-2075,2,S081-02,Label proof set,Commercial printing and labels,23,sets,45.50,1046.50,17,RCV-081-02,open,true,0
+PO-2076,1,S082-01,Double wall carton pack,Packaging and shipping materials,12,packs,26.75,321.00,10,RCV-082-01,open,true,0
+PO-2076,2,S082-02,Tamper resistant seal roll,Packaging and shipping materials,20,rolls,6.00,120.00,13,RCV-082-02,open,true,0
+PO-2077,1,S083-01,Preventive maintenance visit,Building inspection and maintenance,6,visits,211.50,1269.00,3,RCV-083-01,open,true,0
+PO-2077,2,S083-02,Equipment inspection,Building inspection and maintenance,12,inspections,104.75,1257.00,10,RCV-083-02,open,true,0
+PO-2078,1,S084-01,Three pole relay,Electrical fittings and controls,6,units,65.00,390.00,6,RCV-084-01,open,true,0
+PO-2078,2,S084-02,Industrial cable reel,Electrical fittings and controls,7,reels,150.50,1053.50,6,RCV-084-02,open,true,0
+PO-2079,1,S085-01,Double wall carton pack,Packaging and shipping materials,7,packs,36.00,252.00,5,RCV-085-01,closed,true,0
+PO-2079,2,S085-02,Tamper resistant seal roll,Packaging and shipping materials,21,rolls,20.75,435.75,11,RCV-085-02,closed,true,0
+PO-2080,1,S086-01,Layout production brief,Creative production and design,25,briefs,178.00,4450.00,,SVC-086-01,open,false,0
+PO-2080,2,S086-02,Campaign asset revision,Creative production and design,7,revisions,76.25,533.75,,SVC-086-02,open,false,0
+PO-2081,1,S087-01,Site sampling visit,Environmental field services,10,visits,184.25,1842.50,3,RCV-087-01,closed,true,0
+PO-2081,2,S087-02,Water quality field panel,Environmental field services,9,panels,123.00,1107.00,4,RCV-087-02,closed,true,0
+PO-2082,1,S088-01,Ergonomic chair,Office furniture and fixtures,20,chairs,207.75,4155.00,15,RCV-088-01,open,true,0
+PO-2082,2,S088-02,Height adjustable desk base,Office furniture and fixtures,9,units,220.25,1982.25,9,RCV-088-02,open,true,0
+PO-2083,1,S089-01,Site sampling visit,Environmental field services,24,visits,192.50,4620.00,12,RCV-089-01,open,true,0
+PO-2083,2,S089-02,Water quality field panel,Environmental field services,25,panels,136.00,3400.00,3,RCV-089-02,open,true,0
+PO-2084,1,S090-01,Preventive maintenance visit,Building inspection and maintenance,21,visits,204.50,4294.50,5,RCV-090-01,open,true,0
+PO-2084,2,S090-02,Equipment inspection,Building inspection and maintenance,12,inspections,92.50,1110.00,7,RCV-090-02,open,true,0
+PO-2085,1,S091-01,Bearing assembly kit,Industrial consumables,6,kits,105.75,634.50,5,RCV-091-01,open,true,0
+PO-2085,2,S091-02,Machine guard panel,Industrial consumables,8,panels,152.25,1218.00,5,RCV-091-02,open,true,0
+PO-2086,1,S092-01,Bearing assembly kit,Industrial consumables,13,kits,86.25,1121.25,11,RCV-092-01,open,true,0
+PO-2086,2,S092-02,Machine guard panel,Industrial consumables,20,panels,156.50,3130.00,18,RCV-092-02,open,true,0
+PO-2087,1,S093-01,Three pole relay,Electrical fittings and controls,18,units,76.75,1381.50,4,RCV-093-01,open,true,0
+PO-2087,2,S093-02,Industrial cable reel,Electrical fittings and controls,15,reels,155.25,2328.75,10,RCV-093-02,open,true,0
+PO-2088,1,S094-01,Product sheet print lot,Commercial printing and labels,7,lots,75.00,525.00,5,RCV-094-01,open,true,0
+PO-2088,2,S094-02,Label proof set,Commercial printing and labels,24,sets,40.50,972.00,23,RCV-094-02,open,true,0
+PO-2089,1,S095-01,Indexing job,Data reporting and digitization,6,jobs,118.25,709.50,,SVC-095-01,open,false,0
+PO-2089,2,S095-02,Validation report,Data reporting and digitization,21,reports,72.75,1527.75,,SVC-095-02,open,false,0
+PO-2090,1,S096-01,Regional pallet delivery,Freight and delivery services,17,deliveries,221.75,3769.75,8,RCV-096-01,open,true,0
+PO-2090,2,S096-02,Liftgate handling,Freight and delivery services,18,stops,47.75,859.50,18,RCV-096-02,open,true,0
+PO-2091,1,S097-01,Aluminum channel bundle,Fabricated metal stock,16,bundles,146.50,2344.00,13,RCV-097-01,open,true,0
+PO-2091,2,S097-02,Stainless bracket set,Fabricated metal stock,18,sets,108.75,1957.50,11,RCV-097-02,open,true,0
+PO-2092,1,S098-01,Double wall carton pack,Packaging and shipping materials,16,packs,21.50,344.00,14,RCV-098-01,open,true,0
+PO-2092,2,S098-02,Tamper resistant seal roll,Packaging and shipping materials,9,rolls,6.75,60.75,5,RCV-098-02,open,true,0
+PO-2093,1,S099-01,Double wall carton pack,Packaging and shipping materials,12,packs,26.25,315.00,9,RCV-099-01,open,true,0
+PO-2093,2,S099-02,Tamper resistant seal roll,Packaging and shipping materials,8,rolls,23.25,186.00,4,RCV-099-02,open,true,0
+PO-2094,1,S100-01,Aluminum channel bundle,Fabricated metal stock,12,bundles,146.75,1761.00,9,RCV-100-01,open,true,0
+PO-2094,2,S100-02,Stainless bracket set,Fabricated metal stock,6,sets,106.25,637.50,3,RCV-100-02,open,true,0
+PO-2095,1,S101-01,Double wall carton pack,Packaging and shipping materials,10,packs,43.75,437.50,5,RCV-101-01,open,true,0
+PO-2095,2,S101-02,Tamper resistant seal roll,Packaging and shipping materials,18,rolls,27.00,486.00,7,RCV-101-02,open,true,0
+PO-2096,1,S102-01,Layout production brief,Creative production and design,13,briefs,178.25,2317.25,,SVC-102-01,closed,false,0
+PO-2096,2,S102-02,Campaign asset revision,Creative production and design,11,revisions,90.75,998.25,,SVC-102-02,closed,false,0
+PO-2097,1,S103-01,Layout production brief,Creative production and design,25,briefs,173.50,4337.50,,SVC-103-01,open,false,0
+PO-2097,2,S103-02,Campaign asset revision,Creative production and design,9,revisions,65.50,589.50,,SVC-103-02,open,false,0
+PO-2098,1,S104-01,Product sheet print lot,Commercial printing and labels,18,lots,77.75,1399.50,9,RCV-104-01,open,true,0
+PO-2098,2,S104-02,Label proof set,Commercial printing and labels,15,sets,57.25,858.75,10,RCV-104-02,open,true,0
+PO-2099,1,S105-01,Aluminum channel bundle,Fabricated metal stock,7,bundles,148.25,1037.75,6,RCV-105-01,open,true,0
+PO-2099,2,S105-02,Stainless bracket set,Fabricated metal stock,22,sets,99.75,2194.50,6,RCV-105-02,open,true,0
+PO-2100,1,S106-01,Regional pallet delivery,Freight and delivery services,15,deliveries,238.75,3581.25,7,RCV-106-01,open,true,0
+PO-2100,2,S106-02,Liftgate handling,Freight and delivery services,13,stops,44.75,581.75,12,RCV-106-02,open,true,0
+PO-2101,1,S107-01,Workshop facilitation,Training and instructional design,7,sessions,263.25,1842.75,,SVC-107-01,open,false,0
+PO-2101,2,S107-02,Participant materials pack,Training and instructional design,11,packs,22.75,250.25,,SVC-107-02,open,false,0
+PO-2102,1,S108-01,Double wall carton pack,Packaging and shipping materials,19,packs,27.50,522.50,5,RCV-108-01,open,true,0
+PO-2102,2,S108-02,Tamper resistant seal roll,Packaging and shipping materials,12,rolls,23.00,276.00,8,RCV-108-02,open,true,0
+PO-2103,1,S109-01,Regional pallet delivery,Freight and delivery services,16,deliveries,243.25,3892.00,6,RCV-109-01,open,true,0
+PO-2103,2,S109-02,Liftgate handling,Freight and delivery services,13,stops,42.25,549.25,6,RCV-109-02,open,true,0
+PO-2104,1,S110-01,Workshop facilitation,Training and instructional design,21,sessions,277.75,5832.75,,SVC-110-01,open,false,0
+PO-2104,2,S110-02,Participant materials pack,Training and instructional design,21,packs,49.00,1029.00,,SVC-110-02,open,false,0
+PO-2105,1,S111-01,Product sheet print lot,Commercial printing and labels,9,lots,93.50,841.50,4,RCV-111-01,closed,true,0
+PO-2105,2,S111-02,Label proof set,Commercial printing and labels,16,sets,44.25,708.00,15,RCV-111-02,closed,true,0
+PO-2106,1,S112-01,Regional pallet delivery,Freight and delivery services,11,deliveries,230.25,2532.75,8,RCV-112-01,open,true,0
+PO-2106,2,S112-02,Liftgate handling,Freight and delivery services,10,stops,35.50,355.00,8,RCV-112-02,open,true,0
+PO-2107,1,S113-01,Double wall carton pack,Packaging and shipping materials,18,packs,37.75,679.50,14,RCV-113-01,open,true,0
+PO-2107,2,S113-02,Tamper resistant seal roll,Packaging and shipping materials,12,rolls,9.25,111.00,11,RCV-113-02,open,true,0
+PO-2108,1,S114-01,Three pole relay,Electrical fittings and controls,11,units,72.25,794.75,11,RCV-114-01,open,true,0
+PO-2108,2,S114-02,Industrial cable reel,Electrical fittings and controls,8,reels,164.75,1318.00,7,RCV-114-02,open,true,0
+PO-2109,1,S115-01,Workshop facilitation,Training and instructional design,18,sessions,274.00,4932.00,,SVC-115-01,open,false,0
+PO-2109,2,S115-02,Participant materials pack,Training and instructional design,9,packs,41.50,373.50,,SVC-115-02,open,false,0
+PO-2110,1,S116-01,Double wall carton pack,Packaging and shipping materials,20,packs,29.00,580.00,14,RCV-116-01,closed,true,0
+PO-2110,2,S116-02,Tamper resistant seal roll,Packaging and shipping materials,19,rolls,17.50,332.50,17,RCV-116-02,closed,true,0
+PO-2111,1,S117-01,Preventive maintenance visit,Building inspection and maintenance,9,visits,221.50,1993.50,3,RCV-117-01,open,true,0
+PO-2111,2,S117-02,Equipment inspection,Building inspection and maintenance,24,inspections,100.75,2418.00,19,RCV-117-02,open,true,0
+PO-2112,1,S118-01,Double wall carton pack,Packaging and shipping materials,24,packs,17.00,408.00,11,RCV-118-01,open,true,0
+PO-2112,2,S118-02,Tamper resistant seal roll,Packaging and shipping materials,8,rolls,30.00,240.00,4,RCV-118-02,open,true,0
+PO-2113,1,S119-01,Aluminum channel bundle,Fabricated metal stock,20,bundles,151.50,3030.00,15,RCV-119-01,closed,true,0
+PO-2113,2,S119-02,Stainless bracket set,Fabricated metal stock,13,sets,96.25,1251.25,12,RCV-119-02,closed,true,0
+PO-2114,1,S120-01,Layout production brief,Creative production and design,25,briefs,168.25,4206.25,,SVC-120-01,open,false,0
+PO-2114,2,S120-02,Campaign asset revision,Creative production and design,21,revisions,89.00,1869.00,,SVC-120-02,open,false,0
+PO-2115,1,S121-01,Fall protection kit,Worksite safety equipment,25,kits,130.00,3250.00,8,RCV-121-01,open,true,0
+PO-2115,2,S121-02,Eye protection case,Worksite safety equipment,15,cases,46.50,697.50,10,RCV-121-02,open,true,0
+PO-2116,1,S122-01,Double wall carton pack,Packaging and shipping materials,9,packs,18.25,164.25,8,RCV-122-01,open,true,0
+PO-2116,2,S122-02,Tamper resistant seal roll,Packaging and shipping materials,10,rolls,23.75,237.50,3,RCV-122-02,open,true,0
+PO-2117,1,S123-01,Product sheet print lot,Commercial printing and labels,16,lots,80.50,1288.00,6,RCV-123-01,open,true,0
+PO-2117,2,S123-02,Label proof set,Commercial printing and labels,14,sets,59.00,826.00,14,RCV-123-02,open,true,0
+PO-2118,1,S124-01,Site sampling visit,Environmental field services,6,visits,188.00,1128.00,4,RCV-124-01,open,true,0
+PO-2118,2,S124-02,Water quality field panel,Environmental field services,20,panels,131.75,2635.00,20,RCV-124-02,open,true,0
+PO-2119,1,S125-01,Ergonomic chair,Office furniture and fixtures,24,chairs,197.25,4734.00,16,RCV-125-01,open,true,0
+PO-2119,2,S125-02,Height adjustable desk base,Office furniture and fixtures,10,units,214.00,2140.00,4,RCV-125-02,open,true,0
+PO-2120,1,S126-01,Regional pallet delivery,Freight and delivery services,23,deliveries,221.25,5088.75,17,RCV-126-01,open,true,0
+PO-2120,2,S126-02,Liftgate handling,Freight and delivery services,6,stops,48.75,292.50,5,RCV-126-02,open,true,0
+PO-2121,1,S127-01,Layout production brief,Creative production and design,9,briefs,155.25,1397.25,,SVC-127-01,open,false,0
+PO-2121,2,S127-02,Campaign asset revision,Creative production and design,8,revisions,69.75,558.00,,SVC-127-02,open,false,0
+PO-2122,1,S128-01,Layout production brief,Creative production and design,21,briefs,162.25,3407.25,,SVC-128-01,open,false,0
+PO-2122,2,S128-02,Campaign asset revision,Creative production and design,21,revisions,72.25,1517.25,,SVC-128-02,open,false,0
+PO-2123,1,S129-01,Site sampling visit,Environmental field services,23,visits,195.00,4485.00,13,RCV-129-01,open,true,0
+PO-2123,2,S129-02,Water quality field panel,Environmental field services,22,panels,120.50,2651.00,21,RCV-129-02,open,true,0
+PO-2124,1,S130-01,Reporting workspace access,Software licensing and support,19,seat-month,45.75,869.25,,SVC-130-01,open,false,0
+PO-2124,2,S130-02,Support workspace access,Software licensing and support,17,seat-month,50.00,850.00,,SVC-130-02,open,false,0
+PO-2125,1,S131-01,Indexing job,Data reporting and digitization,25,jobs,122.00,3050.00,,SVC-131-01,open,false,0
+PO-2125,2,S131-02,Validation report,Data reporting and digitization,15,reports,86.25,1293.75,,SVC-131-02,open,false,0
+PO-2126,1,S132-01,Preventive maintenance visit,Building inspection and maintenance,6,visits,225.75,1354.50,3,RCV-132-01,open,true,0
+PO-2126,2,S132-02,Equipment inspection,Building inspection and maintenance,25,inspections,78.75,1968.75,9,RCV-132-02,open,true,0
+PO-2127,1,S133-01,Double wall carton pack,Packaging and shipping materials,12,packs,34.25,411.00,8,RCV-133-01,open,true,0
+PO-2127,2,S133-02,Tamper resistant seal roll,Packaging and shipping materials,19,rolls,9.75,185.25,4,RCV-133-02,open,true,0
+PO-2128,1,S134-01,Compostable serviceware case,Breakroom and catering supplies,22,cases,60.00,1320.00,9,RCV-134-01,open,true,0
+PO-2128,2,S134-02,Reusable tray set,Breakroom and catering supplies,7,sets,79.25,554.75,7,RCV-134-02,open,true,0
+PO-2129,1,S135-01,Three pole relay,Electrical fittings and controls,15,units,67.50,1012.50,14,RCV-135-01,open,true,0
+PO-2129,2,S135-02,Industrial cable reel,Electrical fittings and controls,12,reels,146.50,1758.00,12,RCV-135-02,open,true,0
+PO-2130,1,S136-01,Indexing job,Data reporting and digitization,10,jobs,120.75,1207.50,,SVC-136-01,closed,false,0
+PO-2130,2,S136-02,Validation report,Data reporting and digitization,10,reports,70.50,705.00,,SVC-136-02,closed,false,0
+PO-2131,1,S137-01,Regional pallet delivery,Freight and delivery services,23,deliveries,235.00,5405.00,19,RCV-137-01,open,true,0
+PO-2131,2,S137-02,Liftgate handling,Freight and delivery services,10,stops,62.50,625.00,4,RCV-137-02,open,true,0
+PO-2132,1,S138-01,Regional pallet delivery,Freight and delivery services,14,deliveries,225.50,3157.00,5,RCV-138-01,open,true,0
+PO-2132,2,S138-02,Liftgate handling,Freight and delivery services,24,stops,48.50,1164.00,9,RCV-138-02,open,true,0
+PO-2133,1,S139-01,Layout production brief,Creative production and design,21,briefs,160.50,3370.50,,SVC-139-01,open,false,0
+PO-2133,2,S139-02,Campaign asset revision,Creative production and design,14,revisions,84.75,1186.50,,SVC-139-02,open,false,0
+PO-2134,1,S140-01,Bearing assembly kit,Industrial consumables,25,kits,104.75,2618.75,10,RCV-140-01,open,true,0
+PO-2134,2,S140-02,Machine guard panel,Industrial consumables,25,panels,148.25,3706.25,24,RCV-140-02,open,true,0
+PO-2135,1,S141-01,Product sheet print lot,Commercial printing and labels,18,lots,80.75,1453.50,8,RCV-141-01,open,true,0
+PO-2135,2,S141-02,Label proof set,Commercial printing and labels,16,sets,38.75,620.00,13,RCV-141-02,open,true,0
+PO-2136,1,S142-01,Compostable serviceware case,Breakroom and catering supplies,14,cases,61.75,864.50,13,RCV-142-01,open,true,0
+PO-2136,2,S142-02,Reusable tray set,Breakroom and catering supplies,11,sets,72.00,792.00,6,RCV-142-02,open,true,0
+PO-2137,1,S143-01,Fall protection kit,Worksite safety equipment,22,kits,132.50,2915.00,4,RCV-143-01,open,true,0
+PO-2137,2,S143-02,Eye protection case,Worksite safety equipment,14,cases,66.00,924.00,12,RCV-143-02,open,true,0
+PO-2138,1,S144-01,Workshop facilitation,Training and instructional design,16,sessions,265.50,4248.00,,SVC-144-01,open,false,0
+PO-2138,2,S144-02,Participant materials pack,Training and instructional design,14,packs,40.00,560.00,,SVC-144-02,open,false,0
+PO-2139,1,S145-01,Site sampling visit,Environmental field services,10,visits,175.25,1752.50,9,RCV-145-01,closed,true,0
+PO-2139,2,S145-02,Water quality field panel,Environmental field services,21,panels,114.00,2394.00,15,RCV-145-02,closed,true,0
+PO-2140,1,S146-01,Aluminum channel bundle,Fabricated metal stock,9,bundles,148.50,1336.50,6,RCV-146-01,open,true,0
+PO-2140,2,S146-02,Stainless bracket set,Fabricated metal stock,17,sets,90.00,1530.00,7,RCV-146-02,open,true,0
+PO-2141,1,S147-01,Preventive maintenance visit,Building inspection and maintenance,24,visits,203.75,4890.00,6,RCV-147-01,open,true,0
+PO-2141,2,S147-02,Equipment inspection,Building inspection and maintenance,22,inspections,82.25,1809.50,12,RCV-147-02,open,true,0
+PO-2142,1,S148-01,Indexing job,Data reporting and digitization,23,jobs,142.25,3271.75,,SVC-148-01,closed,false,0
+PO-2142,2,S148-02,Validation report,Data reporting and digitization,10,reports,78.25,782.50,,SVC-148-02,closed,false,0
+PO-2143,1,S149-01,Indexing job,Data reporting and digitization,12,jobs,139.50,1674.00,,SVC-149-01,open,false,0
+PO-2143,2,S149-02,Validation report,Data reporting and digitization,17,reports,83.75,1423.75,,SVC-149-02,open,false,0
+PO-2144,1,S150-01,Workshop facilitation,Training and instructional design,18,sessions,275.25,4954.50,,SVC-150-01,open,false,0
+PO-2144,2,S150-02,Participant materials pack,Training and instructional design,18,packs,25.25,454.50,,SVC-150-02,open,false,0
+PO-2145,1,S151-01,Sample vial case,Laboratory consumables,17,cases,86.75,1474.75,10,RCV-151-01,open,true,0
+PO-2145,2,S151-02,Calibration solution set,Laboratory consumables,20,sets,123.50,2470.00,19,RCV-151-02,open,true,0
+PO-2146,1,S152-01,Compostable serviceware case,Breakroom and catering supplies,12,cases,72.75,873.00,11,RCV-152-01,open,true,0
+PO-2146,2,S152-02,Reusable tray set,Breakroom and catering supplies,8,sets,64.00,512.00,4,RCV-152-02,open,true,0
+PO-2147,1,S153-01,Preventive maintenance visit,Building inspection and maintenance,22,visits,227.75,5010.50,13,RCV-153-01,closed,true,0
+PO-2147,2,S153-02,Equipment inspection,Building inspection and maintenance,18,inspections,89.75,1615.50,8,RCV-153-02,closed,true,0
+PO-2148,1,S154-01,Fall protection kit,Worksite safety equipment,21,kits,142.25,2987.25,8,RCV-154-01,open,true,0
+PO-2148,2,S154-02,Eye protection case,Worksite safety equipment,14,cases,57.00,798.00,14,RCV-154-02,open,true,0
+PO-2149,1,S155-01,Three pole relay,Electrical fittings and controls,10,units,66.75,667.50,8,RCV-155-01,open,true,0
+PO-2149,2,S155-02,Industrial cable reel,Electrical fittings and controls,6,reels,146.25,877.50,3,RCV-155-02,open,true,0
+PO-2150,1,S156-01,Sample vial case,Laboratory consumables,16,cases,87.00,1392.00,11,RCV-156-01,open,true,0
+PO-2150,2,S156-02,Calibration solution set,Laboratory consumables,25,sets,126.00,3150.00,3,RCV-156-02,open,true,0
+PO-2151,1,S157-01,Bearing assembly kit,Industrial consumables,21,kits,99.75,2094.75,16,RCV-157-01,open,true,0
+PO-2151,2,S157-02,Machine guard panel,Industrial consumables,6,panels,132.50,795.00,4,RCV-157-02,open,true,0
+PO-2152,1,S158-01,Product sheet print lot,Commercial printing and labels,13,lots,86.25,1121.25,6,RCV-158-01,open,true,0
+PO-2152,2,S158-02,Label proof set,Commercial printing and labels,14,sets,45.50,637.00,3,RCV-158-02,open,true,0
+PO-2153,1,S159-01,Preventive maintenance visit,Building inspection and maintenance,25,visits,226.25,5656.25,13,RCV-159-01,open,true,0
+PO-2153,2,S159-02,Equipment inspection,Building inspection and maintenance,15,inspections,98.75,1481.25,12,RCV-159-02,open,true,0
+PO-2154,1,S160-01,Double wall carton pack,Packaging and shipping materials,23,packs,36.75,845.25,21,RCV-160-01,open,true,0
+PO-2154,2,S160-02,Tamper resistant seal roll,Packaging and shipping materials,8,rolls,9.50,76.00,8,RCV-160-02,open,true,0
+PO-2155,1,S161-01,Preventive maintenance visit,Building inspection and maintenance,12,visits,225.00,2700.00,10,RCV-161-01,open,true,0
+PO-2155,2,S161-02,Equipment inspection,Building inspection and maintenance,9,inspections,79.00,711.00,7,RCV-161-02,open,true,0
+PO-2156,1,S162-01,Product sheet print lot,Commercial printing and labels,21,lots,90.00,1890.00,13,RCV-162-01,open,true,0
+PO-2156,2,S162-02,Label proof set,Commercial printing and labels,10,sets,44.75,447.50,3,RCV-162-02,open,true,0
+PO-2157,1,S163-01,Aluminum channel bundle,Fabricated metal stock,25,bundles,160.25,4006.25,5,RCV-163-01,open,true,0
+PO-2157,2,S163-02,Stainless bracket set,Fabricated metal stock,13,sets,88.00,1144.00,6,RCV-163-02,open,true,0
+PO-2158,1,S164-01,Bearing assembly kit,Industrial consumables,12,kits,100.50,1206.00,5,RCV-164-01,open,true,0
+PO-2158,2,S164-02,Machine guard panel,Industrial consumables,9,panels,130.25,1172.25,5,RCV-164-02,open,true,0
+PO-2159,1,S165-01,Regional pallet delivery,Freight and delivery services,10,deliveries,245.75,2457.50,10,RCV-165-01,open,true,0
+PO-2159,2,S165-02,Liftgate handling,Freight and delivery services,12,stops,35.00,420.00,7,RCV-165-02,open,true,0
+PO-2160,1,S166-01,Workshop facilitation,Training and instructional design,24,sessions,253.75,6090.00,,SVC-166-01,open,false,0
+PO-2160,2,S166-02,Participant materials pack,Training and instructional design,15,packs,41.75,626.25,,SVC-166-02,open,false,0
+PO-2161,1,S167-01,Preventive maintenance visit,Building inspection and maintenance,19,visits,202.00,3838.00,5,RCV-167-01,open,true,0
+PO-2161,2,S167-02,Equipment inspection,Building inspection and maintenance,20,inspections,89.50,1790.00,16,RCV-167-02,open,true,0
+PO-2162,1,S168-01,Compostable serviceware case,Breakroom and catering supplies,8,cases,53.75,430.00,5,RCV-168-01,open,true,0
+PO-2162,2,S168-02,Reusable tray set,Breakroom and catering supplies,8,sets,62.50,500.00,8,RCV-168-02,open,true,0
+PO-2163,1,S169-01,Layout production brief,Creative production and design,12,briefs,182.00,2184.00,,SVC-169-01,open,false,0
+PO-2163,2,S169-02,Campaign asset revision,Creative production and design,23,revisions,90.25,2075.75,,SVC-169-02,open,false,0
+PO-2164,1,S170-01,Preventive maintenance visit,Building inspection and maintenance,24,visits,215.25,5166.00,19,RCV-170-01,closed,true,0
+PO-2164,2,S170-02,Equipment inspection,Building inspection and maintenance,6,inspections,96.75,580.50,4,RCV-170-02,closed,true,0
+PO-2165,1,S171-01,Sample vial case,Laboratory consumables,9,cases,80.50,724.50,7,RCV-171-01,open,true,0
+PO-2165,2,S171-02,Calibration solution set,Laboratory consumables,11,sets,120.25,1322.75,3,RCV-171-02,open,true,0
+PO-2166,1,S172-01,Workshop facilitation,Training and instructional design,17,sessions,254.50,4326.50,,SVC-172-01,open,false,0
+PO-2166,2,S172-02,Participant materials pack,Training and instructional design,7,packs,44.75,313.25,,SVC-172-02,open,false,0
+PO-2167,1,S173-01,Indexing job,Data reporting and digitization,12,jobs,129.25,1551.00,,SVC-173-01,open,false,0
+PO-2167,2,S173-02,Validation report,Data reporting and digitization,24,reports,78.25,1878.00,,SVC-173-02,open,false,0
+PO-2168,1,S174-01,Aluminum channel bundle,Fabricated metal stock,21,bundles,147.25,3092.25,17,RCV-174-01,closed,true,0
+PO-2168,2,S174-02,Stainless bracket set,Fabricated metal stock,9,sets,109.75,987.75,6,RCV-174-02,closed,true,0
+PO-2169,1,S175-01,Reporting workspace access,Software licensing and support,7,seat-month,39.75,278.25,,SVC-175-01,open,false,0
+PO-2169,2,S175-02,Support workspace access,Software licensing and support,19,seat-month,72.25,1372.75,,SVC-175-02,open,false,0
+PO-2170,1,S176-01,Ergonomic chair,Office furniture and fixtures,25,chairs,203.50,5087.50,12,RCV-176-01,open,true,0
+PO-2170,2,S176-02,Height adjustable desk base,Office furniture and fixtures,23,units,222.25,5111.75,21,RCV-176-02,open,true,0
+PO-2171,1,S177-01,Indexing job,Data reporting and digitization,8,jobs,118.50,948.00,,SVC-177-01,open,false,0
+PO-2171,2,S177-02,Validation report,Data reporting and digitization,21,reports,95.25,2000.25,,SVC-177-02,open,false,0
+PO-2172,1,S178-01,Double wall carton pack,Packaging and shipping materials,17,packs,29.25,497.25,10,RCV-178-01,open,true,0
+PO-2172,2,S178-02,Tamper resistant seal roll,Packaging and shipping materials,7,rolls,8.25,57.75,4,RCV-178-02,open,true,0
+PO-2173,1,S179-01,Layout production brief,Creative production and design,11,briefs,160.00,1760.00,,SVC-179-01,open,false,0
+PO-2173,2,S179-02,Campaign asset revision,Creative production and design,14,revisions,71.25,997.50,,SVC-179-02,open,false,0
+PO-2174,1,S180-01,Site sampling visit,Environmental field services,7,visits,196.75,1377.25,7,RCV-180-01,open,true,0
+PO-2174,2,S180-02,Water quality field panel,Environmental field services,14,panels,124.75,1746.50,4,RCV-180-02,open,true,0
+PO-2175,1,S181-01,Reporting workspace access,Software licensing and support,18,seat-month,34.25,616.50,,SVC-181-01,open,false,0
+PO-2175,2,S181-02,Support workspace access,Software licensing and support,18,seat-month,55.00,990.00,,SVC-181-02,open,false,0
+PO-2176,1,S182-01,Bearing assembly kit,Industrial consumables,16,kits,104.00,1664.00,9,RCV-182-01,open,true,0
+PO-2176,2,S182-02,Machine guard panel,Industrial consumables,20,panels,147.75,2955.00,10,RCV-182-02,open,true,0
+PO-2177,1,S183-01,Sample vial case,Laboratory consumables,9,cases,88.25,794.25,4,RCV-183-01,open,true,0
+PO-2177,2,S183-02,Calibration solution set,Laboratory consumables,11,sets,109.00,1199.00,9,RCV-183-02,open,true,0
+PO-2178,1,S184-01,Site sampling visit,Environmental field services,13,visits,191.25,2486.25,5,RCV-184-01,open,true,0
+PO-2178,2,S184-02,Water quality field panel,Environmental field services,25,panels,122.75,3068.75,22,RCV-184-02,open,true,0
+PO-2179,1,S185-01,Product sheet print lot,Commercial printing and labels,14,lots,94.75,1326.50,12,RCV-185-01,closed,true,0
+PO-2179,2,S185-02,Label proof set,Commercial printing and labels,22,sets,40.25,885.50,21,RCV-185-02,closed,true,0
+PO-2180,1,S186-01,Workshop facilitation,Training and instructional design,6,sessions,269.50,1617.00,,SVC-186-01,open,false,0
+PO-2180,2,S186-02,Participant materials pack,Training and instructional design,14,packs,43.50,609.00,,SVC-186-02,open,false,0
+PO-2181,1,S187-01,Indexing job,Data reporting and digitization,8,jobs,135.75,1086.00,,SVC-187-01,closed,false,0
+PO-2181,2,S187-02,Validation report,Data reporting and digitization,21,reports,72.75,1527.75,,SVC-187-02,closed,false,0
+PO-2182,1,S188-01,Fall protection kit,Worksite safety equipment,25,kits,125.00,3125.00,25,RCV-188-01,open,true,0
+PO-2182,2,S188-02,Eye protection case,Worksite safety equipment,16,cases,46.25,740.00,16,RCV-188-02,open,true,0
+PO-2183,1,S189-01,Sample vial case,Laboratory consumables,8,cases,70.25,562.00,8,RCV-189-01,open,true,0
+PO-2183,2,S189-02,Calibration solution set,Laboratory consumables,12,sets,112.75,1353.00,7,RCV-189-02,open,true,0
+PO-2184,1,S190-01,Double wall carton pack,Packaging and shipping materials,24,packs,42.75,1026.00,10,RCV-190-01,open,true,0
+PO-2184,2,S190-02,Tamper resistant seal roll,Packaging and shipping materials,19,rolls,29.75,565.25,14,RCV-190-02,open,true,0
+PO-2185,1,S191-01,Double wall carton pack,Packaging and shipping materials,15,packs,20.50,307.50,6,RCV-191-01,open,true,0
+PO-2185,2,S191-02,Tamper resistant seal roll,Packaging and shipping materials,21,rolls,13.00,273.00,8,RCV-191-02,open,true,0
+PO-2186,1,S192-01,Fall protection kit,Worksite safety equipment,23,kits,127.50,2932.50,18,RCV-192-01,open,true,0
+PO-2186,2,S192-02,Eye protection case,Worksite safety equipment,22,cases,54.50,1199.00,21,RCV-192-02,open,true,0
+PO-2187,1,S193-01,Indexing job,Data reporting and digitization,14,jobs,118.50,1659.00,,SVC-193-01,open,false,0
+PO-2187,2,S193-02,Validation report,Data reporting and digitization,9,reports,85.50,769.50,,SVC-193-02,open,false,0
+PO-2188,1,S194-01,Double wall carton pack,Packaging and shipping materials,6,packs,28.25,169.50,6,RCV-194-01,open,true,0
+PO-2188,2,S194-02,Tamper resistant seal roll,Packaging and shipping materials,20,rolls,31.00,620.00,20,RCV-194-02,open,true,0
+PO-2189,1,S195-01,Regional pallet delivery,Freight and delivery services,19,deliveries,246.75,4688.25,18,RCV-195-01,open,true,0
+PO-2189,2,S195-02,Liftgate handling,Freight and delivery services,10,stops,44.00,440.00,10,RCV-195-02,open,true,0
+PO-2190,1,S196-01,Indexing job,Data reporting and digitization,20,jobs,137.25,2745.00,,SVC-196-01,open,false,0
+PO-2190,2,S196-02,Validation report,Data reporting and digitization,23,reports,78.75,1811.25,,SVC-196-02,open,false,0
+PO-2191,1,S197-01,Fall protection kit,Worksite safety equipment,21,kits,120.00,2520.00,17,RCV-197-01,open,true,0
+PO-2191,2,S197-02,Eye protection case,Worksite safety equipment,18,cases,65.75,1183.50,13,RCV-197-02,open,true,0
+PO-2192,1,S198-01,Double wall carton pack,Packaging and shipping materials,17,packs,31.00,527.00,12,RCV-198-01,open,true,0
+PO-2192,2,S198-02,Tamper resistant seal roll,Packaging and shipping materials,15,rolls,16.25,243.75,15,RCV-198-02,open,true,0
+PO-2193,1,S199-01,Regional pallet delivery,Freight and delivery services,15,deliveries,231.75,3476.25,5,RCV-199-01,open,true,0
+PO-2193,2,S199-02,Liftgate handling,Freight and delivery services,9,stops,55.00,495.00,4,RCV-199-02,open,true,0
+PO-2194,1,S200-01,Bearing assembly kit,Industrial consumables,19,kits,101.25,1923.75,6,RCV-200-01,open,true,0
+PO-2194,2,S200-02,Machine guard panel,Industrial consumables,19,panels,142.75,2712.25,17,RCV-200-02,open,true,0

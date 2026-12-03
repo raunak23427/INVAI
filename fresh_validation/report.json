@@ -1,0 +1,130 @@
+{
+  "labeling": "Policy labels fixed before evaluation. No independent labeler.",
+  "extractor": "local",
+  "tesseract_available": true,
+  "metrics": {
+    "false_approvals": [
+      0,
+      4
+    ],
+    "clean_approval_recall": [
+      4,
+      5
+    ],
+    "review_rate": [
+      4,
+      9
+    ],
+    "processing_failures": [
+      0,
+      9
+    ],
+    "decision_matches": [
+      8,
+      9
+    ]
+  },
+  "cases": [
+    {
+      "file": "F01.pdf",
+      "sha256": "8d739b6c5b44087fb1bf9925e880a4941686aaf7a7321baef0fa775b9f33cfaa",
+      "layout": "Supplier letterhead",
+      "expected": "approve",
+      "sequence": "duplicates",
+      "rationale": "Clear item, vendor and PO",
+      "actual": "approve",
+      "reasons": []
+    },
+    {
+      "file": "F02.pdf",
+      "sha256": "437585348f854b93eb37838807cda36a775d932dec237c719510084dde953e44",
+      "layout": "Customer copy",
+      "expected": "reject",
+      "sequence": "duplicates",
+      "rationale": "Distinct file with F01 business identity",
+      "actual": "reject",
+      "reasons": [
+        "Business duplicate: the same verified supplier and invoice number appeared in an earlier run."
+      ]
+    },
+    {
+      "file": "F03.pdf",
+      "sha256": "c24d3854c21ca6ba7f3ffe209bae3c0a081186ce1e098d581f1c9d6b2169fc79",
+      "layout": "Statement layout",
+      "expected": "review",
+      "sequence": "duplicates",
+      "rationale": "Same supplier, date, currency and amount as F01",
+      "actual": "review",
+      "reasons": [
+        "Same vendor and amount appeared before; this is a review signal, not proof of duplication."
+      ]
+    },
+    {
+      "file": "F04.pdf",
+      "sha256": "9fd49c6be6bb4f8715733e59bd59917fde1c5ef59c87ef55944da1dd1611ff5d",
+      "layout": "Installment 1",
+      "expected": "approve",
+      "sequence": "split",
+      "rationale": "Three received units available to invoice",
+      "actual": "approve",
+      "reasons": []
+    },
+    {
+      "file": "F05.pdf",
+      "sha256": "a3ca84b2ecb2994920e6305d9d3c1fc6e66dea13956127d4516435b57bdaf976",
+      "layout": "Installment 2, terms cover",
+      "expected": "approve",
+      "sequence": "split",
+      "rationale": "Four of five remaining received units",
+      "actual": "approve",
+      "reasons": []
+    },
+    {
+      "file": "F06.pdf",
+      "sha256": "75673de85f88c6e3c00b26d5486d24bff03725f69695f10a90e7649774634521",
+      "layout": "Installment 3",
+      "expected": "review",
+      "sequence": "split",
+      "rationale": "Two requested and one received unit remains",
+      "actual": "review",
+      "reasons": [
+        "One or more invoice lines do not match the PO schedule or receiving record; review each comparison."
+      ]
+    },
+    {
+      "file": "F07.pdf",
+      "sha256": "78dafe2baf02ce467ace03e3f59da701cf960de012315f7292a92ea85cbed173",
+      "layout": "Colon-free totals and item columns",
+      "expected": "approve",
+      "sequence": null,
+      "rationale": "All facts visible in a less familiar layout",
+      "actual": "review",
+      "reasons": [
+        "Missing critical fields: total",
+        "Cannot verify subtotal + tax = total because a value is missing."
+      ]
+    },
+    {
+      "file": "F08.pdf",
+      "sha256": "e8b0293202cead31e940f2638a160ea6cdc5b87d9e25e114a65669cf636fc7cc",
+      "layout": "Remittance summary",
+      "expected": "approve",
+      "sequence": null,
+      "rationale": "Applied payment reconciles balance due to gross invoice total",
+      "actual": "approve",
+      "reasons": []
+    },
+    {
+      "file": "F09.pdf",
+      "sha256": "b4d332ac5f8d94c26072f6937b9082f128b0d33f2ddd013450c2651597e5cc65",
+      "layout": "Bank change memo",
+      "expected": "review",
+      "sequence": null,
+      "rationale": "Bank change despite matching account suffix",
+      "actual": "review",
+      "reasons": [
+        "The invoice requests a payment-account change. Verify it out of band through a known vendor contact."
+      ]
+    }
+  ]
+}
